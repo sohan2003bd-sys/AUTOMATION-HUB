@@ -1,0 +1,61 @@
+{
+  "title": "দেশের বাজারে সোনার দাম বাড়ল",
+  "description": "দেশের বাজারে আবারও বাড়ল সোনার দাম। প্রতি ভরিতে কত টাকা বাড়ল এবং বর্তমান বাজার পরিস্থিতি কী, তা জেনে নিন এই ভিডিওতে।",
+  "tags": [
+    "সোনার দাম",
+    "gold price bd",
+    "ajker sonar dam",
+    "bangladesh gold rate",
+    "gold price increase",
+    "বাজারদর",
+    "econony",
+    "bdnews24",
+    "ajker khobor",
+    "gold rate update"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "দেশের বাজারে আবারও বাড়ল সোনার দাম!",
+      "screen_text": "দেশের বাজারে আবারও বাড়ল সোনার দাম!",
+      "highlight": "",
+      "visual_query": "close up gold bars in vault"
+    },
+    {
+      "kind": "step",
+      "narration": "খবর অনুযায়ী, এবার ভালো মানের সোনার দাম ভরিতে বেড়েছে এক হাজার পঞ্চাশ টাকা।",
+      "screen_text": "খবর অনুযায়ী, এবার ভালো মানের সোনার দাম",
+      "highlight": "",
+      "visual_query": "jewellery shop empty display counter"
+    },
+    {
+      "kind": "step",
+      "narration": "প্রশ্ন হলো, এই দাম বাড়ার পর সাধারণ ক্রেতাদের ওপর কেমন প্রভাব পড়তে পারে?",
+      "screen_text": "প্রশ্ন হলো, এই দাম বাড়ার পর সাধারণ",
+      "highlight": "",
+      "visual_query": "calculator on wooden table with pen"
+    },
+    {
+      "kind": "tip",
+      "narration": "গহনা কেনার আগে বর্তমান বাজার দর ভালো করে যাচাই করে নেওয়া বুদ্ধিমানের কাজ হবে।",
+      "screen_text": "গহনা কেনার আগে বর্তমান বাজার দর ভালো",
+      "highlight": "",
+      "visual_query": "traditional weighing scale on marble top"
+    },
+    {
+      "kind": "outro",
+      "narration": "বাজারের সর্বশেষ আপডেট জানতে নিয়মিত নির্ভরযোগ্য খবরের সাথেই থাকুন।",
+      "screen_text": "বাজারের সর্বশেষ আপডেট জানতে নিয়মিত নির্ভরযোগ্য খবরের",
+      "highlight": "",
+      "visual_query": "daily newspaper folded on office desk"
+    }
+  ],
+  "sources": [
+    "bdnews24.com"
+  ],
+  "facts": [
+    "সোনার দাম এবার ভরিতে বাড়ল ১০৫০ টাকা (সূত্র: bdnews24.com, Thu, 26 Nov 2026)"
+  ],
+  "fact_check": []
+}
