@@ -1,0 +1,76 @@
+{
+  "title": "অফিসে ক্লান্তি দূর করার দুই মিনিটের কৌশল",
+  "description": "অফিসের কাজের ফাঁকে মানসিক ক্লান্তি দূর করার সহজ উপায়। মাত্র দুই মিনিটে ডিপ ব্রিদিং করে চনমনে থাকুন।",
+  "tags": [
+    "mental health",
+    "deep breathing",
+    "office stress",
+    "health tips",
+    "wellness",
+    "মানসিক স্বাস্থ্য",
+    "অফিস স্ট্রেস",
+    "শ্বাসপ্রশ্বাসের ব্যায়াম",
+    "স্বাস্থ্য টিপস",
+    "রিল্যাক্সেশন"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "অফিসে কাজের চাপে মাথা কি ভারী হয়ে আসছে? এই ক্লান্তি আপনার মনোযোগ ও কাজের গতি কমিয়ে দিতে পারে।",
+      "screen_text": "অফিসে কাজের চাপে মাথা কি ভারী হয়ে",
+      "highlight": "",
+      "visual_query": "empty office desk computer screen"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, চেয়ারে সোজা হয়ে বসুন এবং চোখ বন্ধ করে মন শান্ত করুন।",
+      "screen_text": "এক, চেয়ারে সোজা হয়ে বসুন এবং চোখ",
+      "highlight": "",
+      "visual_query": "wooden office chair empty room"
+    },
+    {
+      "kind": "step",
+      "narration": "দুই, নাক দিয়ে গভীরভাবে চার সেকেন্ড ধরে শ্বাস নিন আর ফুসফুস ভরে ফেলুন।",
+      "screen_text": "দুই, নাক দিয়ে গভীরভাবে চার সেকেন্ড ধরে",
+      "highlight": "",
+      "visual_query": "green indoor plant sunlight window"
+    },
+    {
+      "kind": "step",
+      "narration": "তিন, দুই সেকেন্ড শ্বাস আটকে রেখে ধীরে ধীরে মুখ দিয়ে তা ছেড়ে দিন।",
+      "screen_text": "তিন, দুই সেকেন্ড শ্বাস আটকে রেখে ধীরে",
+      "highlight": "",
+      "visual_query": "glass of water on wooden table"
+    },
+    {
+      "kind": "tip",
+      "narration": "এই প্রক্রিয়াটি মাত্র দুই মিনিট ধরে একটানা চালিয়ে যান এবং মনকে শিথিল করুন।",
+      "screen_text": "এই প্রক্রিয়াটি মাত্র দুই মিনিট ধরে একটানা",
+      "highlight": "",
+      "visual_query": "modern office hallway soft lighting"
+    },
+    {
+      "kind": "outro",
+      "narration": "নিয়মিত ছোট বিরতি আপনার কাজের ক্লান্তি দূর করে এবং কর্মক্ষমতা বাড়িয়ে দেয়।",
+      "screen_text": "নিয়মিত ছোট বিরতি আপনার কাজের ক্লান্তি দূর",
+      "highlight": "",
+      "visual_query": "calm sunset sky through window"
+    }
+  ],
+  "sources": [
+    "Facebook",
+    "Vietnam.vn"
+  ],
+  "facts": [
+    "Delimitation Bill | Rachana Banerjee | 'মহিলা সংরক্ষণ বিল দেশের জন্য হবে' | Zee 24 Ghanta #reelsviral #delimitationbill2026 #Rachanabanerjee #Zee24Ghanta (সূত্র: Facebook, Sun, 29 Nov 2026)",
+    "মাদ্রাসায় আর শুক্রবার ছুটি নয়! #Shorts #MadrasahNews #FridayHoliday #EducationNews (সূত্র: Facebook, Sun, 29 Nov 2026)",
+    "Zee 24 Ghanta. . Delimitation Bill | জোটের ঘরে আরও ভাঙন স্পষ্ট? | Zee 24 Ghanta #INDIABloc #DelimitationBill #ParliamentSession #Zee24Ghanta (সূত্র: Facebook, Sun, 29 Nov 2026)",
+    "আইওএসসিও চেয়ারম্যান: ভিয়েতনামের শেয়ার বাজারের জন্য নতুন সুযোগ। (সূত্র: Vietnam.vn, Fri, 27 Nov 2026)",
+    "CM Suvendu Adhikari | \"যারা মহিলাদের বিরোধী, তারা বিলের বিরুদ্ধে ভোট দেবে!\" মহিলা সংরক্ষণ নিয়ে কড়া বার্তা | #shorts #WomensReservationBill #WomenEmpowerment #LokSabha #zee24ghantadigital (সূত্র: Facebook, Sat, 28 Nov 2026)",
+    "CM Suvendu Adhikari | 'মহিলা সংরক্ষণ বিলের পক্ষে ভোট দেবেন শতাব্দী রায়!' | #shorts #SatabdiRoy #WomensReservationBill #ParliamentSession #Zee24Ghanta (সূত্র: Facebook, Sat, 28 Nov 2026)",
+    "Zee 24 Ghanta. . Delimitation Bill | কোন অঙ্কে পুনর্বিন্যাস বিল পেশ? কী থাকছে সংশোধিত বিলে? | Zee 24 Ghanta #DelimitationBill #ParliamentSession #ConstitutionAmendment #WomenReservation #Zee24Ghanta (সূত্র: Facebook, Sat, 28 Nov 2026)",
+    "Samik on Bangladesh | 'বর্বরেরা সরকার চালাচ্ছে...' #shorts #zee24ghanta #samikbhattacharya #bangladesh #bangladeshunrest #bjpleader (সূত্র: Facebook, Sat, 28 Nov 2026)"
+  ],
+  "fact_check": []
+}
