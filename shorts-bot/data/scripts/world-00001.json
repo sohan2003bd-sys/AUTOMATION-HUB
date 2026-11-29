@@ -1,0 +1,57 @@
+{
+  "title": "স্থলবেষ্টিত দেশ কি সমুদ্রের অধিকার পায়?",
+  "description": "স্থলবেষ্টিত দেশগুলোর আন্তর্জাতিক বাণিজ্যের জন্য প্রতিবেশী দেশের সমুদ্রবন্দর ব্যবহারের আইনি অধিকার কীভাবে কাজ করে, তা জানুন এই ভিডিওতে।",
+  "tags": [
+    "ভূগোল",
+    "আন্তর্জাতিক বাণিজ্য",
+    "সমুদ্রবন্দর",
+    "আইন",
+    "বিশ্ব রাজনীতি",
+    "geography",
+    "international trade",
+    "landlocked countries",
+    "sea port",
+    "law"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "অনেকে মনে করেন, সমুদ্র না থাকলে বুঝি কোনো দেশের আন্তর্জাতিক বাণিজ্যে সমুদ্রবন্দর ব্যবহারের আইনি অধিকার থাকে না।",
+      "screen_text": "অনেকে মনে করেন, সমুদ্র না থাকলে বুঝি",
+      "highlight": "",
+      "visual_query": "vast dry desert landscape"
+    },
+    {
+      "kind": "step",
+      "narration": "কিন্তু জাতিসংঘ সমুদ্র আইন কনভেনশন অনুযায়ী, স্থলবেষ্টিত দেশগুলোর ট্রানজিটের মাধ্যমে সমুদ্রে প্রবেশাধিকারের আইনি স্বীকৃতি রয়েছে।",
+      "screen_text": "কিন্তু জাতিসংঘ সমুদ্র আইন কনভেনশন অনুযায়ী, স্থলবেষ্টিত",
+      "highlight": "",
+      "visual_query": "official legal documents on wooden table"
+    },
+    {
+      "kind": "step",
+      "narration": "এর মানে হলো, ট্রানজিট দেশের ভেতর দিয়ে বন্দর পর্যন্ত পণ্য আনা-নেওয়ার জন্য প্রতিবেশী দেশগুলোর সঙ্গে বিশেষ চুক্তি করতে হয়।",
+      "screen_text": "এর মানে হলো, ট্রানজিট দেশের ভেতর দিয়ে",
+      "highlight": "",
+      "visual_query": "cargo freight train moving through mountains"
+    },
+    {
+      "kind": "tip",
+      "narration": "বাণিজ্যের খরচ কমাতে এই দেশগুলোকে দ্বিপক্ষীয় চুক্তি এবং আন্তর্জাতিক নিয়মের ওপর নির্ভর করতে হয়।",
+      "screen_text": "বাণিজ্যের খরচ কমাতে এই দেশগুলোকে দ্বিপক্ষীয় চুক্তি",
+      "highlight": "",
+      "visual_query": "large container port terminal overhead view"
+    },
+    {
+      "kind": "outro",
+      "narration": "সমুদ্র না থাকলেও আন্তর্জাতিক চুক্তির বলে স্থলবেষ্টিত দেশগুলো বৈশ্বিক বাণিজ্যে যুক্ত থাকে।",
+      "screen_text": "সমুদ্র না থাকলেও আন্তর্জাতিক চুক্তির বলে স্থলবেষ্টিত",
+      "highlight": "",
+      "visual_query": "global shipping lanes map on old globe"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
