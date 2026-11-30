@@ -1,0 +1,68 @@
+{
+  "title": "বিশ্বের সময় নির্ধারণের সহজ হিসাব",
+  "description": "গ্রিনিচ মান সময় বা জিএমটি থেকে কীভাবে বিশ্বের বিভিন্ন দেশের সময়ের ব্যবধান হিসাব করা হয়, তা জেনে নিন খুব সহজে।",
+  "tags": [
+    "GMT",
+    "World Time",
+    "Geography",
+    "Time Zone",
+    "world and geography",
+    "বিশ্ব ও ভূগোল",
+    "সময়",
+    "ভূগোল"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "লন্ডনে যখন দুপুর বারোটা, ঢাকায় তখন কয়টা বাজে?",
+      "screen_text": "লন্ডনে যখন দুপুর বারোটা, ঢাকায় তখন কয়টা",
+      "highlight": "",
+      "visual_query": "old clock tower london"
+    },
+    {
+      "kind": "step",
+      "narration": "কিন্তু আসল কথা হলো, এই সময়ের হিসাব হয় গ্রিনিচ মান সময় বা জিএমটি থেকে।",
+      "screen_text": "কিন্তু আসল কথা হলো, এই সময়ের হিসাব",
+      "highlight": "",
+      "visual_query": "antique brass compass on map"
+    },
+    {
+      "kind": "step",
+      "narration": "পৃথিবী পশ্চিমে থেকে পূর্বে ঘুরছে বলেই প্রতি পনেরো ডিগ্রি দ্রাঘিমার জন্য এক ঘণ্টা সময় বাড়ে।",
+      "screen_text": "পৃথিবী পশ্চিমে থেকে পূর্বে ঘুরছে বলেই প্রতি",
+      "highlight": "",
+      "visual_query": "rotating globe in dark room"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই বিদেশ ভ্রমণের সময় বা আন্তর্জাতিক যোগাযোগের ক্ষেত্রে এই সময়রেখা জানা জরুরি।",
+      "screen_text": "তাই বিদেশ ভ্রমণের সময় বা আন্তর্জাতিক যোগাযোগের",
+      "highlight": "",
+      "visual_query": "vintage pocket watch on wooden table"
+    },
+    {
+      "kind": "outro",
+      "narration": "পৃথিবীর ঘূর্ণনের গতি আর দ্রাঘিমাই ঠিক করে দেয় কার ঘড়িতে কয়টা বাজে।",
+      "screen_text": "পৃথিবীর ঘূর্ণনের গতি আর দ্রাঘিমাই ঠিক করে",
+      "highlight": "",
+      "visual_query": "sunset over prime meridian line"
+    }
+  ],
+  "sources": [
+    "সুনামগঞ্জের খবর",
+    "চ্যানেল এস",
+    "muktokontho.org"
+  ],
+  "facts": [
+    "অ'গ্ন্যা'শ'য়ে'র ক্যা'ন'সা'র সারাতে আসছে ট্যাবলেট (সূত্র: সুনামগঞ্জের খবর, Mon, 30 Nov 2026)",
+    "ইরানের শর্ত না মানলে বন্ধ থাকবে হরমুজ (সূত্র: চ্যানেল এস, Mon, 30 Nov 2026)",
+    "বাংলা কবিতায় লিটল ম্যাগাজিনের বিবর্তন: কাগজ থেকে ডিজিটাল পর্দা (সূত্র: muktokontho.org, Mon, 30 Nov 2026)",
+    "“নাতি-নাতনির মুখ আর দেখা হবে না!” মেয়ের বিয়ের পরই মন খারাপ শঙ্করের (সূত্র: BiswaBangla Sangbad, Sun, 29 Nov 2026)",
+    "Zee 24 Ghanta. . Delimitation Bill | কোন অঙ্কে পুনর্বিন্যাস বিল পেশ? কী থাকছে সংশোধিত বিলে? | Zee 24 Ghanta #DelimitationBill #ParliamentSession #ConstitutionAmendment #WomenReservation #Zee24Ghanta (সূত্র: Facebook, Sat, 28 Nov 2026)",
+    "আর্মিডেলে পোয়াতির আর্তি (সূত্র: Jagonews24, Sat, 28 Nov 2026)",
+    "শুরু নিয়ে বিলম্বের শ‘ঙ্কা (সূত্র: সুনামগঞ্জের খবর, Sun, 29 Nov 2026)",
+    "৮৫০ আসনের ছকে গণতন্ত্র খতমের ষড়যন্ত্র! ডিলিমিটেশন নিয়ে বিজেপিকে নিশানা রাহুলের (সূত্র: BiswaBangla Sangbad, Sun, 29 Nov 2026)"
+  ],
+  "fact_check": []
+}
