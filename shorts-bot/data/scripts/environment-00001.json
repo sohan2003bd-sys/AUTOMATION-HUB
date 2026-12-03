@@ -1,0 +1,57 @@
+{
+  "title": "প্লাস্টিকের বোতলে গরম পানি খাচ্ছেন?",
+  "description": "প্লাস্টিকের বোতলে গরম পানি বা তরল খাবার রাখলে মাইক্রোপ্লাস্টিক শরীরে ঢোকার ঝুঁকি বাড়ে। জেনে নিন নিরাপদ থাকার উপায়।",
+  "tags": [
+    "microplastics",
+    "health tips",
+    "environment",
+    "plastic bottle",
+    "safe drinking",
+    "বাংলা হেলথ টিপস",
+    "পরিবেশ",
+    "স্বাস্থ্য সচেতনতা",
+    "মাইক্রোপ্লাস্টিক",
+    "সতর্কতা"
+  ],
+  "tone": "urgent",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "প্লাস্টিকের বোতলে গরম চা কিংবা পানি খাচ্ছেন কি?",
+      "screen_text": "প্লাস্টিকের বোতলে গরম চা কিংবা পানি খাচ্ছেন",
+      "highlight": "",
+      "visual_query": "hot water pouring in plastic bottle"
+    },
+    {
+      "kind": "step",
+      "narration": "গরম তরলের সংস্পর্শে প্লাস্টিক থেকে হাজার হাজার মাইক্রোপ্লাস্টিক কণা মিশে যায় খাবারে।",
+      "screen_text": "গরম তরলের সংস্পর্শে প্লাস্টিক থেকে হাজার হাজার",
+      "highlight": "",
+      "visual_query": "close up plastic surface texture"
+    },
+    {
+      "kind": "step",
+      "narration": "এই অদৃশ্য কণাগুলো নিয়মিত শরীরে প্রবেশ করলে হরমোনের ভারসাম্য নষ্ট হতে পারে।",
+      "screen_text": "এই অদৃশ্য কণাগুলো নিয়মিত শরীরে প্রবেশ করলে",
+      "highlight": "",
+      "visual_query": "empty laboratory beaker on wooden table"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই গরম পানি বা খাবারের জন্য কাঁচের বোতল কিংবা স্টেইনলেস স্টিলের পাত্র ব্যবহার করুন।",
+      "screen_text": "তাই গরম পানি বা খাবারের জন্য কাঁচের",
+      "highlight": "",
+      "visual_query": "stainless steel water bottle on kitchen counter"
+    },
+    {
+      "kind": "outro",
+      "narration": "সুস্থ থাকতে আজই প্লাস্টিকের বদলে নিরাপদ পাত্র বেছে নিন।",
+      "screen_text": "সুস্থ থাকতে আজই প্লাস্টিকের বদলে নিরাপদ পাত্র",
+      "highlight": "",
+      "visual_query": "glass water pitcher on natural light table"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
