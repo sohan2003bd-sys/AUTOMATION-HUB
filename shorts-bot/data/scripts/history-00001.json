@@ -1,0 +1,64 @@
+{
+  "title": "পিরামিডের পাথর সরাতে ভেজা বালু কেন?",
+  "description": "প্রাচীন মিশরের পিরামিড নির্মাণকারীরা কীভাবে বিশাল পাথরের ব্লক মরুভূমির বালুর ওপর সহজে সরাতেন, জেনে নিন তার বৈজ্ঞানিক সত্যতা।",
+  "tags": [
+    "ইতিহাস",
+    "পিরামিড",
+    "মিশর",
+    "বিজ্ঞান",
+    "Pyramid History",
+    "Ancient Egypt",
+    "History Facts",
+    "Science",
+    "Pyramid Construction",
+    "অজানা তথ্য"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "মরুভূমির ভেজা বালু টেনে নিয়েছিল পিরামিডের ভারী পাথর।",
+      "screen_text": "মরুভূমির ভেজা বালু টেনে নিয়েছিল পিরামিডের ভারী",
+      "highlight": "",
+      "visual_query": "wet desert sand texture close up"
+    },
+    {
+      "kind": "step",
+      "narration": "আগে বিজ্ঞানীরা ভেবেছিলেন হাজার হাজার শ্রমিক বুঝি অসম্ভব কষ্টে পাথর টেনে তুলতো।",
+      "screen_text": "আগে বিজ্ঞানীরা ভেবেছিলেন হাজার হাজার শ্রমিক বুঝি",
+      "highlight": "",
+      "visual_query": "ancient stone quarry wide desert"
+    },
+    {
+      "kind": "step",
+      "narration": "কিন্তু পদার্থবিদরা দেখলেন সঠিক পরিমাণে পানি মেশালে বালুর ঘর্ষণ অর্ধেক কমে যায়।",
+      "screen_text": "কিন্তু পদার্থবিদরা দেখলেন সঠিক পরিমাণে পানি মেশালে",
+      "highlight": "",
+      "visual_query": "water drops falling on sand"
+    },
+    {
+      "kind": "step",
+      "narration": "এর ফলে ভারী স্লেজ গাড়ি সহজেই পিছলে এগিয়ে যেতে পারতো বালুর ওপর দিয়ে।",
+      "screen_text": "এর ফলে ভারী স্লেজ গাড়ি সহজেই পিছলে",
+      "highlight": "",
+      "visual_query": "wooden sled on desert sand"
+    },
+    {
+      "kind": "tip",
+      "narration": "প্রকৃতির সাধারণ উপাদান কাজে লাগিয়েই প্রাচীন মানুষ কঠিন ইঞ্জিনিয়ারিং সমস্যার সমাধান করেছিল।",
+      "screen_text": "প্রকৃতির সাধারণ উপাদান কাজে লাগিয়েই প্রাচীন মানুষ",
+      "highlight": "",
+      "visual_query": "giza pyramid distant landscape view"
+    },
+    {
+      "kind": "outro",
+      "narration": "বুদ্ধি আর বিজ্ঞানের সঠিক প্রয়োগ যেকোনো কঠিন কাজকে সহজ করে দেয়।",
+      "screen_text": "বুদ্ধি আর বিজ্ঞানের সঠিক প্রয়োগ যেকোনো কঠিন",
+      "highlight": "",
+      "visual_query": "sunlight over ancient stone blocks"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
