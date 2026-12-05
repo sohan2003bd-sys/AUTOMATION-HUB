@@ -1,0 +1,57 @@
+{
+  "title": "উপমহাদেশের প্রথম ডাকটিকিট সিন্ধু ডাবস",
+  "description": "উপমহাদেশের প্রথম ডাকটিকিট 'সিন্ধু ডাবস' চালুর ইতিহাস ও এর নামকরণের পেছনের অজানা গল্প। জেনে নিন এই ঐতিহাসিক ডাকটিকিটের খুঁটিনাটি।",
+  "tags": [
+    "সিন্ধু ডাকটিকিট",
+    "সিন্ধু ডাবস",
+    "উপমহাদেশের ইতিহাস",
+    "Postal History",
+    "Scinde Dawk",
+    "British India",
+    "History of Bangladesh",
+    "অজানা তথ্য",
+    "ডাকটিকিট",
+    "Historical Facts"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "অর্ধেক পৃথিবী ঘুরে চিঠি পৌঁছাতে মাস পেরিয়ে যেত, কিন্তু আসল কথা হলো, এই ভোগান্তি কমাতে উপমহাদেশে চালু হয় প্রথম ডাকটিকিট।",
+      "screen_text": "অর্ধেক পৃথিবী ঘুরে চিঠি পৌঁছাতে মাস পেরিয়ে",
+      "highlight": "",
+      "visual_query": "antique brass wax seal on parchment"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, আড়াই আনার এই ডাকটিকিটের নাম ছিল সিন্ধু ডাবস। দুই, ফার্সি শব্দ ডাক আর সিন্ধি শব্দ ডাব মিলে এর নাম হয় সিন্ধু ডাবস।",
+      "screen_text": "এক, আড়াই আনার এই ডাকটিকিটের নাম ছিল",
+      "highlight": "",
+      "visual_query": "faded vintage paper document overhead"
+    },
+    {
+      "kind": "step",
+      "narration": "তিন, আঠারোশো বাহান্ন সালে কমিশনার বার্ট্রেড ফ্রেয়ার এটি প্রথম চালু করেন চিঠিপত্র দ্রুত পাঠানোর জন্য।",
+      "screen_text": "তিন, আঠারোশো বাহান্ন সালে কমিশনার বার্ট্রেড ফ্রেয়ার",
+      "highlight": "",
+      "visual_query": "old brass postal scale on wooden desk"
+    },
+    {
+      "kind": "tip",
+      "narration": "ডাকটিকিটের ইতিহাস জানতে পুরনো সরকারি আর্কাইভ বা ডাক জাদুঘর ঘুরে দেখতে পারেন।",
+      "screen_text": "ডাকটিকিটের ইতিহাস জানতে পুরনো সরকারি আর্কাইভ বা",
+      "highlight": "",
+      "visual_query": "dusty wooden archive shelves historical books"
+    },
+    {
+      "kind": "outro",
+      "narration": "একটি ছোট কাগজ বদলে দিয়েছিল পুরো যোগাযোগ ব্যবস্থা।",
+      "screen_text": "একটি ছোট কাগজ বদলে দিয়েছিল পুরো যোগাযোগ",
+      "highlight": "",
+      "visual_query": "sunlight falling through old arched window"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
