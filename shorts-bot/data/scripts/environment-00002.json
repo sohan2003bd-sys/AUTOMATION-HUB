@@ -1,0 +1,63 @@
+{
+  "title": "শহরের গরমে ছাদবাগান কেন জরুরি",
+  "description": "শহরের অতিরিক্ত গরমে এসির ব্যবহার ও বিদ্যুৎ খরচ কমাতে ছাদবাগানের বৈজ্ঞানিক সুফলগুলো জেনে নিন। ঘর ঠান্ডা রাখার প্রাকৃতিক উপায়।",
+  "tags": [
+    "ছাদবাগান",
+    "রুফটপ গার্ডেন",
+    "শহরের উষ্ণতা",
+    "পরিবেশ",
+    "জলবায়ু পরিবর্তন",
+    "প্রাকৃতিক ঠান্ডা",
+    "rooftop garden",
+    "urban heat",
+    "eco friendly"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "এসি চালিয়েও ঘরের গরম কমছে না? মাসের শেষে বিদ্যুৎ বিল বাড়ছে হু হু করে।",
+      "screen_text": "এসি চালিয়েও ঘরের গরম কমছে না? মাসের",
+      "highlight": "",
+      "visual_query": "modern AC unit on brick wall"
+    },
+    {
+      "kind": "step",
+      "narration": "অনেকের ধারণা ছাদবাগান করলে নাকি ছাদ নষ্ট হয়। কিন্তু বৈজ্ঞানিক সত্য হলো, সঠিক ওয়াটারপ্রুফিং করলে ছাদ সুরক্ষিত থাকে।",
+      "screen_text": "অনেকের ধারণা ছাদবাগান করলে নাকি ছাদ নষ্ট",
+      "highlight": "",
+      "visual_query": "concrete rooftop waterproofing layer"
+    },
+    {
+      "kind": "step",
+      "narration": "সবুজ ছাদ সূর্যের তাপ সরাসরি শোষণ করে না। ফলে ঘরের ভেতর তাপমাত্রা কমে যায় প্রায় দুই থেকে তিন ডিগ্রি সেলসিয়াস।",
+      "screen_text": "সবুজ ছাদ সূর্যের তাপ সরাসরি শোষণ করে",
+      "highlight": "",
+      "visual_query": "lush green rooftop garden aerial"
+    },
+    {
+      "kind": "step",
+      "narration": "এতে এসির ব্যবহার কমে যায়, সাশ্রয় হয় বিদ্যুৎ ও টাকা।",
+      "screen_text": "এতে এসির ব্যবহার কমে যায়, সাশ্রয় হয়",
+      "highlight": "",
+      "visual_query": "electric meter spinning fast close up"
+    },
+    {
+      "kind": "tip",
+      "narration": "আজই ছাদের এক কোণে হালকা টবে গাছ লাগাতে শুরু করুন।",
+      "screen_text": "আজই ছাদের এক কোণে হালকা টবে গাছ",
+      "highlight": "",
+      "visual_query": "small potted plants on balcony floor"
+    },
+    {
+      "kind": "step",
+      "narration": "প্রকৃতির ছোঁয়া বাঁচাবে আপনার পকেট আর পরিবেশ।",
+      "screen_text": "প্রকৃতির ছোঁয়া বাঁচাবে আপনার পকেট আর পরিবেশ।",
+      "highlight": "",
+      "visual_query": "sunlight through green leaves tree"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
