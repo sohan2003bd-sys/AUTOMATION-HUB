@@ -1,0 +1,64 @@
+{
+  "title": "মাটির পাত্রে রান্নার প্রাচীন ঐতিহ্য ও পুষ্টিগুণ",
+  "description": "প্রাচীনকালে পোড়ামাটির পাত্রে রান্নার ইতিহাস এবং খাবারের পুষ্টিগুণ ধরে রাখার বিজ্ঞানসম্মত দিকগুলো জেনে নিন। মাটির হাঁড়ির ব্যবহার আমাদের স্বাস্থ্যের জন্য কেন উপকারী।",
+  "tags": [
+    "মাটির পাত্র",
+    "ঐতিহাসিক রান্না",
+    "পুষ্টিগুণ",
+    "বাঙালি সংস্কৃতি",
+    "ancient cookware",
+    "terracotta cooking",
+    "healthy cooking",
+    "traditional food",
+    "food history",
+    "bangla shorts"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "আধুনিক যুগের নন-স্টিক কড়াইয়ের অনেক আগে, মানুষ পোড়ামাটির পাত্রে রান্না করে দীর্ঘজীবী হতো।",
+      "screen_text": "আধুনিক যুগের নন-স্টিক কড়াইয়ের অনেক আগে, মানুষ",
+      "highlight": "",
+      "visual_query": "old clay pot on fire"
+    },
+    {
+      "kind": "step",
+      "narration": "ইতিহাস বলে, সিন্ধু সভ্যতা থেকে শুরু করে প্রাচীন বাংলায় রান্নার প্রধান মাধ্যম ছিল এই মাটির হাঁড়ি।",
+      "screen_text": "ইতিহাস বলে, সিন্ধু সভ্যতা থেকে শুরু করে",
+      "highlight": "",
+      "visual_query": "ancient terracotta artifacts museum"
+    },
+    {
+      "kind": "step",
+      "narration": "মাটির পাত্রের পোরস বা ছিদ্র দিয়ে ধীরে ধীরে তাপ ও আর্দ্রতা চলাচল করে, যা খাবারের প্রাকৃতিক তেল ও পুষ্টি বজায় রাখে।",
+      "screen_text": "মাটির পাত্রের পোরস বা ছিদ্র দিয়ে ধীরে",
+      "highlight": "",
+      "visual_query": "steam rising from clay pot"
+    },
+    {
+      "kind": "step",
+      "narration": "এর ফলে অতিরিক্ত তেল ছাড়াই খাবার সেদ্ধ হয় এবং মাটির ক্ষারীয় গুণ অম্লতা কমায়।",
+      "screen_text": "এর ফলে অতিরিক্ত তেল ছাড়াই খাবার সেদ্ধ",
+      "highlight": "",
+      "visual_query": "raw vegetables on wooden table"
+    },
+    {
+      "kind": "tip",
+      "narration": "স্বাস্থ্যের সুরক্ষায় সপ্তাহে অন্তত একদিন মাটির পাত্রে রান্না করা খাবার খাওয়ার অভ্যাস করতে পারেন।",
+      "screen_text": "স্বাস্থ্যের সুরক্ষায় সপ্তাহে অন্তত একদিন মাটির পাত্রে",
+      "highlight": "",
+      "visual_query": "traditional Bengali meal served"
+    },
+    {
+      "kind": "outro",
+      "narration": "প্রকৃতির কাছাকাছি থাকা মানেই শরীরকে সুস্থ রাখা।",
+      "screen_text": "প্রকৃতির কাছাকাছি থাকা মানেই শরীরকে সুস্থ রাখা।",
+      "highlight": "",
+      "visual_query": "sunlight through green leaves"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
