@@ -1,0 +1,64 @@
+{
+  "title": "নতুন সংস্কৃতিতে ভ্রমণের সহজ উপায়",
+  "description": "ভ্রমণের সময় নতুন সংস্কৃতি ও স্থানীয় মানুষের জীবনযাত্রাকে সম্মান জানানোর কার্যকরী কিছু উপায় জেনে নিন। কীভাবে সহজে খাপ খাইয়ে নেবেন, তা জানুন এই ভিডিওতে।",
+  "tags": [
+    "travel tips",
+    "travel culture",
+    "ভ্রমণ টিপস",
+    "culture shock",
+    "travel guide",
+    "travel vlog",
+    "culture",
+    "lifestyle",
+    "ঘুরে বেড়ানো",
+    "বাংলাদেশী ভ্লগ"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "ভ্রমণে গিয়ে স্থানীয় মানুষের বিরাগভাজন হতে না চাইলে কিছু নিয়ম মানা জরুরি।",
+      "screen_text": "ভ্রমণে গিয়ে স্থানীয় মানুষের বিরাগভাজন হতে না",
+      "highlight": "",
+      "visual_query": "busy airport departure board"
+    },
+    {
+      "kind": "step",
+      "narration": "ভিন্ন সংস্কৃতিতে খাপ খাওয়ানোর প্রথম শর্ত হলো স্থানীয় খাদ্যাভ্যাস ও আচারকে সম্মান করা।",
+      "screen_text": "ভিন্ন সংস্কৃতিতে খাপ খাওয়ানোর প্রথম শর্ত হলো",
+      "highlight": "",
+      "visual_query": "traditional local spices market"
+    },
+    {
+      "kind": "step",
+      "narration": "যাওয়ার আগে সেখানকার প্রধান তিনটি সামাজিক নিয়ম বা শিষ্টাচার জেনে নিন।",
+      "screen_text": "যাওয়ার আগে সেখানকার প্রধান তিনটি সামাজিক নিয়ম",
+      "highlight": "",
+      "visual_query": "ancient city map overhead"
+    },
+    {
+      "kind": "tip",
+      "narration": "ছবি তোলার আগে সবসময় অনুমতি নিন, বিশেষ করে মানুষের ক্ষেত্রে।",
+      "screen_text": "ছবি তোলার আগে সবসময় অনুমতি নিন, বিশেষ",
+      "highlight": "",
+      "visual_query": "historic cobblestone street empty"
+    },
+    {
+      "kind": "tip",
+      "narration": "স্থানীয় ভাষায় ধন্যবাদ বলতে শেখা যোগাযোগ অনেক সহজ করে দেয়।",
+      "screen_text": "স্থানীয় ভাষায় ধন্যবাদ বলতে শেখা যোগাযোগ অনেক",
+      "highlight": "",
+      "visual_query": "notebook with pen on wooden desk"
+    },
+    {
+      "kind": "outro",
+      "narration": "ভ্রমণ শুধু দেখার নয়, বরং শেখার এবং শ্রদ্ধাবোধ তৈরির এক সুন্দর সুযোগ।",
+      "screen_text": "ভ্রমণ শুধু দেখার নয়, বরং শেখার এবং",
+      "highlight": "",
+      "visual_query": "sunset over mountain landscape"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
