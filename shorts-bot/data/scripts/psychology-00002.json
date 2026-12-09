@@ -1,0 +1,63 @@
+{
+  "title": "বড় সিদ্ধান্ত নেওয়ার সহজ বৈজ্ঞানিক উপায়",
+  "description": "সারাদিন ছোট সিদ্ধান্ত নিতে নিতে ক্লান্ত? জেনে নিন কীভাবে বিজ্ঞানের নিয়ম মেনে অতিরিক্ত চিন্তা বা ডিসিশন ফ্যাটিগ এড়াবেন।",
+  "tags": [
+    "ডিসিশন ফ্যাটিগ",
+    "মনস্তত্ত্ব",
+    "অভ্যাস",
+    "decision fatigue",
+    "psychology",
+    "productivity",
+    "lifestyle",
+    "মানসিক স্বাস্থ্য",
+    "productivity tips bangla"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "সারাদিন ছোটখাটো সিদ্ধান্ত নিতে গিয়েই কি মাথা কাজ করা বন্ধ করে দেয়? কিন্তু আসল কথা হলো, এটা কোনো দুর্বলতা নয়, এর নাম ডিসিশন ফ্যাটিগ।",
+      "screen_text": "সারাদিন ছোটখাটো সিদ্ধান্ত নিতে গিয়েই কি মাথা",
+      "highlight": "",
+      "visual_query": "person holding head in hands at desk"
+    },
+    {
+      "kind": "step",
+      "narration": "বিজ্ঞান বলছে, আমাদের মস্তিষ্ক প্রতিদিন একটা নির্দিষ্ট পরিমাণ সিদ্ধান্তই নিখুঁতভাবে নিতে পারে।",
+      "screen_text": "বিজ্ঞান বলছে, আমাদের মস্তিষ্ক প্রতিদিন একটা নির্দিষ্ট",
+      "highlight": "",
+      "visual_query": "human brain anatomy glowing neuroscience"
+    },
+    {
+      "kind": "step",
+      "narration": "সকালের দিকে এই ক্ষমতা সবচেয়ে বেশি থাকে, আর বেলা বাড়ার সাথে সাথে তা কমতে থাকে।",
+      "screen_text": "সকালের দিকে এই ক্ষমতা সবচেয়ে বেশি থাকে,",
+      "highlight": "",
+      "visual_query": "sunlight through office window morning"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই কঠিন বা বড় সিদ্ধান্তগুলো সবসময় সকালের দিকে নেওয়ার চেষ্টা করুন।",
+      "screen_text": "তাই কঠিন বা বড় সিদ্ধান্তগুলো সবসময় সকালের",
+      "highlight": "",
+      "visual_query": "hot coffee cup on wooden table morning"
+    },
+    {
+      "kind": "tip",
+      "narration": "খাবার বা পোশাকের মতো অপ্রয়োজনীয় ছোট সিদ্ধান্ত আগের রাতে গুছিয়ে রাখুন।",
+      "screen_text": "খাবার বা পোশাকের মতো অপ্রয়োজনীয় ছোট সিদ্ধান্ত",
+      "highlight": "",
+      "visual_query": "neatly folded clothes in wooden wardrobe"
+    },
+    {
+      "kind": "outro",
+      "narration": "মস্তিষ্কের শক্তি অপচয় না করে তাকে সঠিক কাজে লাগান।",
+      "screen_text": "মস্তিষ্কের শক্তি অপচয় না করে তাকে সঠিক",
+      "highlight": "",
+      "visual_query": "minimalist desk setup with plant"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
