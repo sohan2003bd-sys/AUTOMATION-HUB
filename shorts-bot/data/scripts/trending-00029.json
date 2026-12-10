@@ -1,0 +1,61 @@
+{
+  "title": "ঘূর্ণিঝড় কানি: উপকূলীয় এলাকার সর্বশেষ আপডেট",
+  "description": "ভারত মহাসাগরে সৃষ্ট প্রবল ঘূর্ণিঝড় কানি নিয়ে আবহাওয়া দপ্তরের সর্বশেষ সতর্কতা ও উপকূলীয় অঞ্চলের প্রস্তুতি সম্পর্কে জেনে নিন। নিরাপদে থাকুন, সচেতন থাকুন।",
+  "tags": [
+    "ঘূর্ণিঝড় কানি",
+    "Cyclone Kani",
+    "আবহাওয়া বার্তা",
+    "weather update",
+    "বাংলাদেশ আবহাওয়া",
+    "ঘূর্ণিঝড় সতর্কতা",
+    "natural disaster",
+    "breaking news",
+    "সতর্কবার্তা",
+    "current affairs"
+  ],
+  "tone": "urgent",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "ভারত মহাসাগরে শক্তি বাড়িয়ে প্রবল ঘূর্ণিঝড়ে পরিণত হয়েছে কানি।",
+      "screen_text": "ভারত মহাসাগরে শক্তি বাড়িয়ে প্রবল ঘূর্ণিঝড়ে পরিণত",
+      "highlight": "",
+      "visual_query": "rough ocean waves stormy weather"
+    },
+    {
+      "kind": "step",
+      "narration": "আবহাওয়া দপ্তরের তথ্য অনুযায়ী, আগামী শুক্রবার নাগাদ এটি উপকূলীয় ভূখণ্ডে আঘাত হানতে পারে।",
+      "screen_text": "আবহাওয়া দপ্তরের তথ্য অনুযায়ী, আগামী শুক্রবার নাগাদ",
+      "highlight": "",
+      "visual_query": "dark storm clouds over sea"
+    },
+    {
+      "kind": "step",
+      "narration": "এই ঝড়ের প্রভাবে উপকূলীয় অঞ্চলে ঝোড়ো হাওয়া ও ভারী বৃষ্টির আশঙ্কা রয়েছে।",
+      "screen_text": "এই ঝড়ের প্রভাবে উপকূলীয় অঞ্চলে ঝোড়ো হাওয়া",
+      "highlight": "",
+      "visual_query": "heavy rain on coastal water surface"
+    },
+    {
+      "kind": "tip",
+      "narration": "দুর্যোগ মোকাবিলায় উপকূলের বাসিন্দাদের সরকারি নির্দেশনা মেনে চলার অনুরোধ জানানো হচ্ছে।",
+      "screen_text": "দুর্যোগ মোকাবিলায় উপকূলের বাসিন্দাদের সরকারি নির্দেশনা মেনে",
+      "highlight": "",
+      "visual_query": "empty concrete storm shelter building"
+    },
+    {
+      "kind": "outro",
+      "narration": "প্রকৃতির এই রূপ বদলের মাঝে সচেতনতাই আমাদের সবচেয়ে বড় সুরক্ষা।",
+      "screen_text": "প্রকৃতির এই রূপ বদলের মাঝে সচেতনতাই আমাদের",
+      "highlight": "",
+      "visual_query": "calm lighthouse against grey horizon"
+    }
+  ],
+  "sources": [
+    "Anandabazar Patrika"
+  ],
+  "facts": [
+    "ভারত মহাসাগরে প্রবল ঘূর্ণিঝড়ে পরিণত হল ‘কানি’! শুক্রবার আছড়ে পড়তে পারে ভূখণ্ডে, কতটা প্রভাব পড়বে এ দেশে (সূত্র: Anandabazar Patrika, Wed, 09 Dec 2026)"
+  ],
+  "fact_check": []
+}
