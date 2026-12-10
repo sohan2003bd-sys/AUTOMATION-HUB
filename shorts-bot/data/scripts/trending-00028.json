@@ -1,0 +1,68 @@
+{
+  "title": "বাংলাদেশের আকাশসীমা লঙ্ঘন ও জাতিসংঘের মন্তব্য",
+  "description": "ভারতের বিরুদ্ধে বাংলাদেশের আকাশসীমা লঙ্ঘনের অভিযোগ এবং এ বিষয়ে জাতিসংঘের সাম্প্রতিক মন্তব্য নিয়ে আজকের আলোচনা। জেনে নিন বিস্তারিত।",
+  "tags": [
+    "বাংলাদেশ আকাশসীমা",
+    "ভারত বাংলাদেশ সম্পর্ক",
+    "জাতিসংঘ",
+    "আজকের খবর",
+    "current affairs bangladesh",
+    "bangladesh airspace",
+    "un statement",
+    "dw news bangla",
+    "breaking news bangladesh",
+    "bd news"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "বাংলাদেশের আকাশসীমা লঙ্ঘনের অভিযোগ নিয়ে আসলে কী বলছে জাতিসংঘ?",
+      "screen_text": "বাংলাদেশের আকাশসীমা লঙ্ঘনের অভিযোগ নিয়ে আসলে কী",
+      "highlight": "",
+      "visual_query": "radar screen rotating dark room"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, ভারতের বিরুদ্ধে সম্প্রতি বাংলাদেশের আকাশসীমা লঙ্ঘনের গুরুতর অভিযোগ উঠেছে।",
+      "screen_text": "এক, ভারতের বিরুদ্ধে সম্প্রতি বাংলাদেশের আকাশসীমা লঙ্ঘনের",
+      "highlight": "",
+      "visual_query": "commercial airplane flying cloudy sky"
+    },
+    {
+      "kind": "step",
+      "narration": "দুই, এই ঘটনায় আন্তর্জাতিক মহল এবং গণমাধ্যমে বিষয়টি নিয়ে আলোচনা শুরু হয়েছে।",
+      "screen_text": "দুই, এই ঘটনায় আন্তর্জাতিক মহল এবং গণমাধ্যমে",
+      "highlight": "",
+      "visual_query": "newsroom microphones empty table"
+    },
+    {
+      "kind": "step",
+      "narration": "তিন, পরিস্থিতি নিয়ে জাতিসংঘ তাদের উদ্বেগের কথা জানিয়েছে এবং উভয়পক্ষকে সংযত থাকার আহ্বান জানিয়েছে।",
+      "screen_text": "তিন, পরিস্থিতি নিয়ে জাতিসংঘ তাদের উদ্বেগের কথা",
+      "highlight": "",
+      "visual_query": "united nations building exterior flag"
+    },
+    {
+      "kind": "tip",
+      "narration": "জাতীয় নিরাপত্তার স্বার্থে এমন حساس বিষয়ে সবসময় অফিসিয়াল ও নির্ভরযোগ্য সংবাদমাধ্যম থেকে তথ্য জানুন।",
+      "screen_text": "জাতীয় নিরাপত্তার স্বার্থে এমন حساس বিষয়ে সবসময়",
+      "highlight": "",
+      "visual_query": "newspaper resting wooden desk"
+    },
+    {
+      "kind": "outro",
+      "narration": "আকাশসীমা লঙ্ঘন ও আন্তর্জাতিক কূটনীতির প্রতিটি আপডেট জানতে নির্ভরযোগ্য সূত্রের সাথেই থাকুন।",
+      "screen_text": "আকাশসীমা লঙ্ঘন ও আন্তর্জাতিক কূটনীতির প্রতিটি আপডেট",
+      "highlight": "",
+      "visual_query": "globe spinning dark background"
+    }
+  ],
+  "sources": [
+    "DW.com"
+  ],
+  "facts": [
+    "ভারতের বিরুদ্ধে বাংলাদেশের আকাশসীমা লঙ্ঘনের অভিযোগ ও জাতিসংঘের মন্তব্য (সূত্র: DW.com, Tue, 08 Dec 2026)"
+  ],
+  "fact_check": []
+}
