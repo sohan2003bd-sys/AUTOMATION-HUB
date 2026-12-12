@@ -1,0 +1,68 @@
+{
+  "title": "আন্তর্জাতিক বাজারে স্বর্ণের দাম ৩ লাখ ৮০ হাজার ডলারে",
+  "description": "আন্তর্জাতিক বাজারে স্বর্ণের দাম বেড়ে প্রতি ভরি ৩ লাখ ৮০ হাজার ডলারের কাছাকাছি পৌঁছানোর সাম্প্রতিক তথ্যটি জেনে নিন। বৈশ্বিক বাজারে এই দামের প্রভাব ও সচেতনতা।",
+  "tags": [
+    "স্বর্ণের দাম",
+    "Gold Price",
+    "আন্তর্জাতিক বাজার",
+    "Gold Market",
+    "অর্থনীতি",
+    "Economy",
+    "বাংলাদেশ",
+    "Daily Manobkantha",
+    "সচেতনতা",
+    "Gold Rate"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "সোনার দাম শুধু আমাদের দেশেই বাড়ে, এমন ধারণা একদম ঠিক নয়।",
+      "screen_text": "সোনার দাম শুধু আমাদের দেশেই বাড়ে, এমন",
+      "highlight": "",
+      "visual_query": "luxury gold bullion stack close up"
+    },
+    {
+      "kind": "step",
+      "narration": "চলতি বছরের ডিসেম্বরের দশ তারিখে আন্তর্জাতিক বাজারে বাড়ল স্বর্ণের দাম।",
+      "screen_text": "চলতি বছরের ডিসেম্বরের দশ তারিখে আন্তর্জাতিক বাজারে",
+      "highlight": "",
+      "visual_query": "global financial market trading screen"
+    },
+    {
+      "kind": "step",
+      "narration": "বিশ্ব বাজারে এখন প্রতি ভরি স্বর্ণের দাম পৌঁছে গেছে তিন লাখ আশি হাজার ডলারের কাছাকাছি।",
+      "screen_text": "বিশ্ব বাজারে এখন প্রতি ভরি স্বর্ণের দাম",
+      "highlight": "",
+      "visual_query": "heavy gold bars in bank vault"
+    },
+    {
+      "kind": "tip",
+      "narration": "বিশ্ব অর্থনীতির এই পরিবর্তনের প্রভাব পড়তে পারে স্থানীয় বাজারেও।",
+      "screen_text": "বিশ্ব অর্থনীতির এই পরিবর্তনের প্রভাব পড়তে পারে",
+      "highlight": "",
+      "visual_query": "empty traditional jewelry shop interior"
+    },
+    {
+      "kind": "tip",
+      "narration": "যেকোনো বড় আর্থিক সিদ্ধান্তের আগে বাজারের বর্তমান পরিস্থিতি যাচাই করে নিন।",
+      "screen_text": "যেকোনো বড় আর্থিক সিদ্ধান্তের আগে বাজারের বর্তমান",
+      "highlight": "",
+      "visual_query": "calculator and financial newspaper on desk"
+    },
+    {
+      "kind": "outro",
+      "narration": "বৈশ্বিক বাজার পরিস্থিতির ওপর নজর রাখাই এখন সবচেয়ে বুদ্ধিমানের কাজ।",
+      "screen_text": "বৈশ্বিক বাজার পরিস্থিতির ওপর নজর রাখাই এখন",
+      "highlight": "",
+      "visual_query": "digital world map glowing network lines"
+    }
+  ],
+  "sources": [
+    "Daily Manobkantha"
+  ],
+  "facts": [
+    "আন্তর্জাতিক বাজারে বাড়ল স্বর্ণের দাম, ভরি ৩ লাখ ৮০ হাজার ডলারের কাছাকাছি (সূত্র: Daily Manobkantha, Thu, 10 Dec 2026)"
+  ],
+  "fact_check": []
+}
