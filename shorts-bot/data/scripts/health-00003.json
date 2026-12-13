@@ -1,0 +1,63 @@
+{
+  "title": "প্রক্রিয়াজাত খাবার বাদ দিয়ে রোগ প্রতিরোধ ক্ষমতা বাড়ান",
+  "description": "প্রতিদিনের খাবারে প্রক্রিয়াজাত খাবার এড়িয়ে ঘরে তৈরি পুষ্টিকর খাবার রাখার মাধ্যমে শরীরের রোগ প্রতিরোধ ক্ষমতা স্বাভাবিক রাখার সহজ উপায় জেনে নিন। সুস্থ থাকতে আজই অভ্যাস বদলান।",
+  "tags": [
+    "health tips",
+    "healthy food",
+    "রোগ প্রতিরোধ ক্ষমতা",
+    "স্বাস্থ্য টিপস",
+    "ঘরোয়া খাবার",
+    "immune system",
+    "healthy diet",
+    "bangla health tips",
+    "nutrition"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "প্যাকেটজাত খাবারে আপনার শরীরের রোগ প্রতিরোধ ক্ষমতা প্রতিদিন কতটা কমছে, জানেন কি?",
+      "screen_text": "প্যাকেটজাত খাবারে আপনার শরীরের রোগ প্রতিরোধ ক্ষমতা",
+      "highlight": "",
+      "visual_query": "supermarket junk food aisle shelves"
+    },
+    {
+      "kind": "step",
+      "narration": "আগে আমাদের খাবারে ছিল তাজা সবজি আর ঘরে তৈরি নানা পদ।",
+      "screen_text": "আগে আমাদের খাবারে ছিল তাজা সবজি আর",
+      "highlight": "",
+      "visual_query": "fresh vegetables on wooden table"
+    },
+    {
+      "kind": "step",
+      "narration": "এখন সেই জায়গা দখল করেছে কেমিক্যালে ভরা প্রক্রিয়াজাত ফাস্টফুড।",
+      "screen_text": "এখন সেই জায়গা দখল করেছে কেমিক্যালে ভরা",
+      "highlight": "",
+      "visual_query": "packaged instant noodles on counter"
+    },
+    {
+      "kind": "tip",
+      "narration": "এতে শরীরের ভেতর পুষ্টির ঘাটতি তৈরি হয় এবং রোগ প্রতিরোধ ক্ষমতা দুর্বল হয়ে পড়ে।",
+      "screen_text": "এতে শরীরের ভেতর পুষ্টির ঘাটতি তৈরি হয়",
+      "highlight": "",
+      "visual_query": "empty white ceramic bowl overhead"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই প্রসেসড খাবার বাদ দিয়ে পাতে রাখুন ডাল, শাকসবজি আর ঘরে রান্না করা খাবার।",
+      "screen_text": "তাই প্রসেসড খাবার বাদ দিয়ে পাতে রাখুন",
+      "highlight": "",
+      "visual_query": "bowl of lentil soup close up"
+    },
+    {
+      "kind": "outro",
+      "narration": "সঠিক খাবারে গড়ে উঠুক আপনার শরীরের শক্ত প্রতিরোধ প্রাচীর।",
+      "screen_text": "সঠিক খাবারে গড়ে উঠুক আপনার শরীরের শক্ত",
+      "highlight": "",
+      "visual_query": "sunlight through kitchen window morning"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
