@@ -1,0 +1,58 @@
+{
+  "title": "মহাকাশে কেন স্লো চলে ঘড়ি?",
+  "description": "আলবার্ট আইনস্টাইনের আপেক্ষিকতার তত্ত্ব অনুযায়ী মহাকাশে আলোর গতিতে চললে কেন সময় ধীর হয়ে যায়, তা জানুন সহজ বাংলায়।",
+  "tags": [
+    "বিজ্ঞান",
+    "মহাকাশ",
+    "আইনস্টাইন",
+    "আপেক্ষিকতার তত্ত্ব",
+    "সময়",
+    "Physics",
+    "Space",
+    "Einstein",
+    "Time Dilation",
+    "Science Facts",
+    "বাংলা বিজ্ঞান"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "মহাকাশ মানেই কি ঘড়ির কাঁটার চিরন্তন গতি? ধারণাটা ভুল।",
+      "screen_text": "মহাকাশ মানেই কি ঘড়ির কাঁটার চিরন্তন গতি?",
+      "highlight": "",
+      "visual_query": "analog clock ticking dark space"
+    },
+    {
+      "kind": "step",
+      "narration": "আলবার্ট আইনস্টাইনের আপেক্ষিকতার তত্ত্ব বলে, গতি বাড়লে সময় ধীরে চলে।",
+      "screen_text": "আলবার্ট আইনস্টাইনের আপেক্ষিকতার তত্ত্ব বলে, গতি বাড়লে",
+      "highlight": "",
+      "visual_query": "old physics equations paper blackboard"
+    },
+    {
+      "kind": "step",
+      "narration": "অর্থাৎ আপনি আলোর কাছাকাছি গতিতে চললে আপনার জন্য সময় স্লো হয়ে যাবে।",
+      "screen_text": "অর্থাৎ আপনি আলোর কাছাকাছি গতিতে চললে আপনার",
+      "highlight": "",
+      "visual_query": "fast moving light streaks galaxy"
+    },
+    {
+      "kind": "tip",
+      "narration": "পৃথিবীর স্যাটেলাইটগুলো এই নিয়মের মুখোমুখি হয়, তাই তাদের ঘড়ি নিখুঁত রাখতে বিশেষ কারিগরি ব্যবহার করা হয়।",
+      "screen_text": "পৃথিবীর স্যাটেলাইটগুলো এই নিয়মের মুখোমুখি হয়, তাই",
+      "highlight": "",
+      "visual_query": "satellite orbiting planet earth"
+    },
+    {
+      "kind": "outro",
+      "narration": "মহাবিশ্বে সময় কোনো ধ্রুবক নয়, এটি গতি আর দূরত্বের ওপর নির্ভর করে বদলে যায়।",
+      "screen_text": "মহাবিশ্বে সময় কোনো ধ্রুবক নয়, এটি গতি",
+      "highlight": "",
+      "visual_query": "starry night sky time lapse"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
