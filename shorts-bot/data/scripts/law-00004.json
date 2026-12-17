@@ -1,0 +1,63 @@
+{
+  "title": "ভোক্তা অধিকার অভিযোগ জানানোর সঠিক নিয়ম",
+  "description": "কেনা পণ্যে প্রতারিত হলে বা ত্রুটি থাকলে কীভাবে জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরে আইনি অভিযোগ জানাবেন, তা জেনে নিন এই ভিডিওতে। আইন জানুন, সচেতন থাকুন।",
+  "tags": [
+    "ভোক্তা অধিকার",
+    "আইনি সহায়তা",
+    "consumer rights bangladesh",
+    "vokta odhikar",
+    "legal rights",
+    "complaint process",
+    "আইন ও অধিকার",
+    "সচেতনতা",
+    "shopping rights"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "কেনা পণ্যে প্রতারিত হলে বা ত্রুটি পেলে ৩০ দিনের মধ্যে আপনি আইনি প্রতিকার চাইতে পারেন।",
+      "screen_text": "কেনা পণ্যে প্রতারিত হলে বা ত্রুটি পেলে",
+      "highlight": "",
+      "visual_query": "damaged cardboard box indoor"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, ক্রয়ের রশিদ বা ক্যাশ মেমো এবং ত্রুটিপূর্ণ পণ্যের ছবি বা ভিডিও প্রমাণ হিসেবে সংরক্ষণ করুন।",
+      "screen_text": "এক, ক্রয়ের রশিদ বা ক্যাশ মেমো এবং",
+      "highlight": "",
+      "visual_query": "receipt on wooden table"
+    },
+    {
+      "kind": "step",
+      "narration": "দুই, ঘটনার ত্রিশ দিনের মধ্যে লিখিত অভিযোগ তৈরি করুন যেখানে আপনার ও অভিযুক্ত প্রতিষ্ঠানের বিবরণ থাকবে।",
+      "screen_text": "দুই, ঘটনার ত্রিশ দিনের মধ্যে লিখিত অভিযোগ",
+      "highlight": "",
+      "visual_query": "writing on official document"
+    },
+    {
+      "kind": "step",
+      "narration": "তিন, জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরে সশরীরে গিয়ে অথবা ইমেইলের মাধ্যমে অভিযোগ জমা দিন।",
+      "screen_text": "তিন, জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরে সশরীরে",
+      "highlight": "",
+      "visual_query": "modern government office building exterior"
+    },
+    {
+      "kind": "tip",
+      "narration": "সঠিক প্রমাণ থাকলে অধিদপ্তর তদন্ত করে আইন অনুযায়ী ব্যবস্থা গ্রহণ করে থাকে।",
+      "screen_text": "সঠিক প্রমাণ থাকলে অধিদপ্তর তদন্ত করে আইন",
+      "highlight": "",
+      "visual_query": "legal scales on table"
+    },
+    {
+      "kind": "outro",
+      "narration": "সঠিক নিয়ম জেনে নিজের অধিকার রক্ষা করুন এবং আইনি সহায়তা নিন।",
+      "screen_text": "সঠিক নিয়ম জেনে নিজের অধিকার রক্ষা করুন",
+      "highlight": "",
+      "visual_query": "empty city street at dusk"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
