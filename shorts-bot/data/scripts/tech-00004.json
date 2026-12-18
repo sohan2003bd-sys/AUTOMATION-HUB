@@ -1,0 +1,62 @@
+{
+  "title": "ফোনের চার্জ ও প্রসেসর বাঁচানোর সহজ উপায়",
+  "description": "স্মার্টফোনের ব্যাকগ্রাউন্ডে অপ্রয়োজনীয় অ্যাপের ডেটা রিফ্রেশ বন্ধ করে ফোনের প্রসেসর ও ব্যাটারির ওপর চাপ কমানোর কার্যকর কৌশল জেনে নিন। খুব সহজেই আপনার ফোনের কার্যক্ষমতা বাড়িয়ে নিন।",
+  "tags": [
+    "smartphone battery saver",
+    "phone speed boost",
+    "background data off",
+    "tech tips bangla",
+    "smart phone tips",
+    "প্রযুক্তির টিপস",
+    "ব্যাটারি বাঁচানোর উপায়",
+    "মোবাইল টিপস"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "আপনার ফোন কি পকেটেই গরম হয়ে যায় আর চার্জ ফুরিয়ে যায় জলদি?",
+      "screen_text": "আপনার ফোন কি পকেটেই গরম হয়ে যায়",
+      "highlight": "",
+      "visual_query": "overheated smartphone on wooden desk"
+    },
+    {
+      "kind": "step",
+      "narration": "কারণ, আপনি ব্যবহার না করলেও ব্যাকগ্রাউন্ডে অজস্র অ্যাপ নিজে থেকেই ডেটা রিফ্রেশ করতে থাকে।",
+      "screen_text": "কারণ, আপনি ব্যবহার না করলেও ব্যাকগ্রাউন্ডে অজস্র",
+      "highlight": "",
+      "visual_query": "close up modern smartphone processor chip"
+    },
+    {
+      "kind": "step",
+      "narration": "এতে প্রসেসরের ওপর একটানা চাপ পড়ে এবং ব্যাটারি দ্রুত শেষ হতে শুরু করে।",
+      "screen_text": "এতে প্রসেসরের ওপর একটানা চাপ পড়ে এবং",
+      "highlight": "",
+      "visual_query": "battery percentage dropping fast screen"
+    },
+    {
+      "kind": "tip",
+      "narration": "সমাধান হলো, ফোনের সেটিংস থেকে ব্যাকগ্রাউন্ড অ্যাপ রিফ্রেশ বা ব্যাকগ্রাউন্ড ডাটা লিমিট বন্ধ করে দেওয়া।",
+      "screen_text": "সমাধান হলো, ফোনের সেটিংস থেকে ব্যাকগ্রাউন্ড অ্যাপ",
+      "highlight": "",
+      "visual_query": "finger tapping mobile phone settings menu"
+    },
+    {
+      "kind": "tip",
+      "narration": "প্রয়োজনীয় নয় এমন অ্যাপগুলোর ক্ষেত্রে এই কাজটি করলেই ফোনের গতি অনেকটাই বেড়ে যাবে।",
+      "screen_text": "প্রয়োজনীয় নয় এমন অ্যাপগুলোর ক্ষেত্রে এই কাজটি",
+      "highlight": "",
+      "visual_query": "smooth scrolling on smartphone screen"
+    },
+    {
+      "kind": "outro",
+      "narration": "অপ্রয়োজনীয় ব্যাকগ্রাউন্ড প্রসেস বন্ধ রাখুন, ফোন রাখবে চমৎকার পারফর্ম্যান্স।",
+      "screen_text": "অপ্রয়োজনীয় ব্যাকগ্রাউন্ড প্রসেস বন্ধ রাখুন, ফোন রাখবে",
+      "highlight": "",
+      "visual_query": "smartphone resting peacefully on table"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
