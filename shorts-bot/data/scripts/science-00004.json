@@ -1,0 +1,64 @@
+{
+  "title": "আমাদের চোখ কি ফাইভ কে ক্যামেরার চেয়েও শক্তিশালী?",
+  "description": "মানুষের চোখের ফোটোগ্রাফিক রেজুলেশন আসলে কত এবং মস্তিষ্ক কীভাবে ঝাপসা ছবি নিখুঁত করে তোলে, তা জানুন এই ভিডিওতে। চোখের ক্ষমতা সম্পর্কে জানুন সহজে।",
+  "tags": [
+    "বিজ্ঞান",
+    "চোখ",
+    "মানুষের চোখ",
+    "বিজ্ঞান ও প্রযুক্তি",
+    "eye resolution",
+    "human eye",
+    "science facts",
+    "bangla science",
+    "amazing facts",
+    "brain power"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "মানুষের চোখ নাকি পাঁচশো সাতাত্তর মেগাপিক্সেলের ক্যামেরা, কিন্তু আসল কথা হলো চোখ একা এত বড় ছবি তৈরি করে না।",
+      "screen_text": "মানুষের চোখ নাকি পাঁচশো সাতাত্তর মেগাপিক্সেলের ক্যামেরা,",
+      "highlight": "",
+      "visual_query": "macro shot human iris changing light"
+    },
+    {
+      "kind": "step",
+      "narration": "আমাদের চোখের রেটিনার মাঝখানের অংশটা আসলে খুব ছোট এবং চারপাশে ছবি বেশ ঝাপসা থাকে।",
+      "screen_text": "আমাদের চোখের রেটিনার মাঝখানের অংশটা আসলে খুব",
+      "highlight": "",
+      "visual_query": "blurry out of focus camera lens"
+    },
+    {
+      "kind": "step",
+      "narration": "প্রতি সেকেন্ডে চোখ দ্রুত নড়ে এবং মস্তিষ্ক এই টুকরো টুকরো ঝাপসা ছবিগুলো একসঙ্গে জুড়ে দেয়।",
+      "screen_text": "প্রতি সেকেন্ডে চোখ দ্রুত নড়ে এবং মস্তিষ্ক",
+      "highlight": "",
+      "visual_query": "fast moving optical fiber light streams"
+    },
+    {
+      "kind": "step",
+      "narration": "মস্তিষ্কের এই নিখুঁত প্রসেসিংয়ের ফলেই আমরা চারপাশটা একটা পরিষ্কার, রঙিন ও স্থিতিশীল দৃশ্য হিসেবে দেখি।",
+      "screen_text": "মস্তিষ্কের এই নিখুঁত প্রসেসিংয়ের ফলেই আমরা চারপাশটা",
+      "highlight": "",
+      "visual_query": "complex neural network glowing pulses"
+    },
+    {
+      "kind": "tip",
+      "narration": "চোখকে সুস্থ রাখতে প্রতি বিশ মিনিট পর পর স্ক্রিন থেকে দূরে অন্য দিকে তাকান এবং পর্যাপ্ত আলো রাখুন।",
+      "screen_text": "চোখকে সুস্থ রাখতে প্রতি বিশ মিনিট পর",
+      "highlight": "",
+      "visual_query": "green nature view through glass window"
+    },
+    {
+      "kind": "outro",
+      "narration": "চোখের এই জাদুকরী ক্ষমতা কেবল লেন্সের নয়, আসল খেলাটা চলে আমাদের মস্তিষ্কের ভেতরে।",
+      "screen_text": "চোখের এই জাদুকরী ক্ষমতা কেবল লেন্সের নয়,",
+      "highlight": "",
+      "visual_query": "wide angle starry night sky timelapse"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
