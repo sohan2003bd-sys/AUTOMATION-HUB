@@ -1,0 +1,61 @@
+{
+  "title": "কলকাতায় মরশুমের শীতলতম দিন, পারদ নামল বারোয়",
+  "description": "কলকাতায় চলতি শীতের মরশুমের শীতলতম দিনে পারদ নেমেছে বারো ডিগ্রির ঘরে। ১৭ ডিসেম্বর ছাব্বিশ সালের আবহাওয়ার এই আপডেট জেনে নিন। ঠান্ডা থেকে সুরক্ষায় প্রয়োজনীয় সতর্কতা অবলম্বন করুন।",
+  "tags": [
+    "Kolkata weather",
+    "kolkata cold",
+    "weather update",
+    "abp ananda",
+    "kolkata news",
+    "winter in kolkata",
+    "kolkata temperature",
+    "বাংলা খবর",
+    "শীতের খবর",
+    "কলকাতা আবহাওয়া"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "কলকাতায় আজ চলতি মরশুমের সবচেয়ে ঠান্ডা দিন, পারদ সরাসরি নেমে এল বারো ডিগ্রির ঘরে।",
+      "screen_text": "কলকাতায় আজ চলতি মরশুমের সবচেয়ে ঠান্ডা দিন,",
+      "highlight": "",
+      "visual_query": "foggy morning kolkata street empty"
+    },
+    {
+      "kind": "step",
+      "narration": "অফিসিয়াল তথ্য অনুযায়ী, সতেরো ডিসেম্বর ছাব্বিশ সালে শীতের এই জোরালো আমেজ টের পাচ্ছে শহরবাসী।",
+      "screen_text": "অফিসিয়াল তথ্য অনুযায়ী, সতেরো ডিসেম্বর ছাব্বিশ সালে",
+      "highlight": "",
+      "visual_query": "thermometer showing low temperature outdoor"
+    },
+    {
+      "kind": "step",
+      "narration": "অনেকেই ভাবছেন শীত বুঝি সবে শুরু, কিন্তু চলতি বছরে এই প্রথম পারদ এতটা কমল।",
+      "screen_text": "অনেকেই ভাবছেন শীত বুঝি সবে শুরু, কিন্তু",
+      "highlight": "",
+      "visual_query": "winter morning park bench mist"
+    },
+    {
+      "kind": "tip",
+      "narration": "সকালের দিকে ঠান্ডা হাওয়া বেশি থাকায় বয়স্ক ও শিশুদের বাড়তি সতর্কতা নেওয়া দরকার।",
+      "screen_text": "সকালের দিকে ঠান্ডা হাওয়া বেশি থাকায় বয়স্ক",
+      "highlight": "",
+      "visual_query": "warm woolen clothes folded on table"
+    },
+    {
+      "kind": "outro",
+      "narration": "হঠাৎ এই তাপমাত্রা পতনের দিনে সুস্থ থাকতে প্রয়োজনমতো গরম পোশাক ব্যবহার করুন।",
+      "screen_text": "হঠাৎ এই তাপমাত্রা পতনের দিনে সুস্থ থাকতে",
+      "highlight": "",
+      "visual_query": "hot tea cup steam close up"
+    }
+  ],
+  "sources": [
+    "ABP Ananda"
+  ],
+  "facts": [
+    "Weather Update: কলকাতায় মরশুমের শীতলতম দিন, পারদ নামল ১২- র ঘরে, চলতি বছর এই প্রথম, সারা সপ্তাহ (সূত্র: ABP Ananda, Thu, 17 Dec 2026)"
+  ],
+  "fact_check": []
+}
