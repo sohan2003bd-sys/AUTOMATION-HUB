@@ -1,0 +1,64 @@
+{
+  "title": "আন্তর্জাতিক নদী ও পানিবণ্টন আইন",
+  "description": "সীমান্তবর্তী নদীগুলোর পানি কীভাবে ভাগ হয় এবং আন্তর্জাতিক আইন কীভাবে দেশগুলোর মধ্যে সমতা বজায় রাখে, তা জানুন এই ভিডিওতে। নদীর পানির সুষম ব্যবহারে চুক্তির ভূমিকা সহজ বাংলায়।",
+  "tags": [
+    "international rivers",
+    "water sharing",
+    "river law",
+    "geography",
+    "world rivers",
+    "नदी",
+    "পানিবণ্টন",
+    "আন্তর্জাতিক নদী",
+    "ভূগোল",
+    "নদী আইন"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "পানির অভাবে আপনার সেচ বা খাবার পানির সরবরাহ হঠাৎ বন্ধ হলে জীবন কতটা কঠিন হবে?",
+      "screen_text": "পানির অভাবে আপনার সেচ বা খাবার পানির",
+      "highlight": "",
+      "visual_query": "dry cracked earth riverbed"
+    },
+    {
+      "kind": "step",
+      "narration": "বিশ্বের শতকরের বেশি নদী একাধিক দেশের ওপর দিয়ে বয়ে গেছে।",
+      "screen_text": "বিশ্বের শতকরের বেশি নদী একাধিক দেশের ওপর",
+      "highlight": "",
+      "visual_query": "aerial view winding river"
+    },
+    {
+      "kind": "step",
+      "narration": "১৯৯৭ সালের জাতিসংঘ কনভেনশন অনুযায়ী, দেশগুলোকে নদীর পানির ন্যায্য ও যৌক্তিক ব্যবহার নিশ্চিত করতে হয়।",
+      "screen_text": "১৯৯৭ সালের জাতিসংঘ কনভেনশন অনুযায়ী, দেশগুলোকে নদীর",
+      "highlight": "",
+      "visual_query": "old legal documents on wooden table"
+    },
+    {
+      "kind": "step",
+      "narration": "এর মানে হলো, ওপরের দেশের ব্যবহারের কারণে নিচের দেশের মানুষের জীবন ও প্রকৃতি যেন ক্ষতিগ্রস্ত না হয়।",
+      "screen_text": "এর মানে হলো, ওপরের দেশের ব্যবহারের কারণে",
+      "highlight": "",
+      "visual_query": "flowing water through mountain valley"
+    },
+    {
+      "kind": "tip",
+      "narration": "সংকট এড়াতে দেশগুলোর মধ্যে দ্বিপক্ষীয় চুক্তি এবং যৌথ নদী কমিশন কাজ করে।",
+      "screen_text": "সংকট এড়াতে দেশগুলোর মধ্যে দ্বিপক্ষীয় চুক্তি এবং",
+      "highlight": "",
+      "visual_query": "empty modern conference room"
+    },
+    {
+      "kind": "outro",
+      "narration": "আন্তর্জাতিক আইন ও পারস্পরিক চুক্তিয়েই নদীর পানির ন্যায্য হিস্যা রক্ষা সম্ভব।",
+      "screen_text": "আন্তর্জাতিক আইন ও পারস্পরিক চুক্তিয়েই নদীর পানির",
+      "highlight": "",
+      "visual_query": "sunset over calm water surface"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
