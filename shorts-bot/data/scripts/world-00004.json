@@ -1,0 +1,64 @@
+{
+  "title": "ভৌগোলিক কারণে কিছু দেশ কেন জলবায়ু সংকটে?",
+  "description": "ভৌগোলিক অবস্থান কীভাবে কোনো দেশকে চরম জলবায়ু সংকটের মুখে ফেলে, তা জানুন এই ভিডিওতে। পরিবেশ রক্ষায় সচেতন হোন।",
+  "tags": [
+    "জলবায়ু সংকট",
+    "ভূগোল",
+    "পরিবেশ",
+    "world geography",
+    "climate crisis",
+    "bangla shorts",
+    "global climate",
+    "nature",
+    "science",
+    "earth"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "মানচিত্রের একটা নির্দিষ্ট দাগ কি ঠিক করে দিতে পারে কোনো দেশের ভবিষ্যৎ?",
+      "screen_text": "মানচিত্রের একটা নির্দিষ্ট দাগ কি ঠিক করে",
+      "highlight": "",
+      "visual_query": "wide shot old globe map"
+    },
+    {
+      "kind": "step",
+      "narration": "আগে অনেক দেশ প্রাকৃতিক প্রাচীরে সুরক্ষিত ছিল, কিন্তু এখন সমুদ্রপৃষ্ঠের উচ্চতা ও তাপমাত্রা দুটোই বদলে গেছে।",
+      "screen_text": "আগে অনেক দেশ প্রাকৃতিক প্রাচীরে সুরক্ষিত ছিল,",
+      "highlight": "",
+      "visual_query": "aerial view ocean waves rocky coast"
+    },
+    {
+      "kind": "step",
+      "narration": "ভৌগোলিক অবস্থান, যেমন দ্বীপরাষ্ট্র বা পাহাড়ি উপত্যকা, এসব অঞ্চলকে চরম আবহাওয়ার মুখে ফেলছে।",
+      "screen_text": "ভৌগোলিক অবস্থান, যেমন দ্বীপরাষ্ট্র বা পাহাড়ি উপত্যকা,",
+      "highlight": "",
+      "visual_query": "dry cracked earth arid landscape"
+    },
+    {
+      "kind": "step",
+      "narration": "এর ফলে শুধু ওই দেশগুলো নয়, বিশ্ব অর্থনীতি ও খাদ্য নিরাপত্তায় এর সরাসরি প্রভাব পড়ছে।",
+      "screen_text": "এর ফলে শুধু ওই দেশগুলো নয়, বিশ্ব",
+      "highlight": "",
+      "visual_query": "empty shipping containers port yard"
+    },
+    {
+      "kind": "tip",
+      "narration": "বিশেষজ্ঞদের পরামর্শ মেনে কার্বন নিঃসরণ কমানো এবং স্থানীয় পরিবেশ সুরক্ষা নীতি জোরদার করা দরকার।",
+      "screen_text": "বিশেষজ্ঞদের পরামর্শ মেনে কার্বন নিঃসরণ কমানো এবং",
+      "highlight": "",
+      "visual_query": "modern solar panels rooftop array"
+    },
+    {
+      "kind": "outro",
+      "narration": "ভৌগোলিক বাস্তবতাকে অস্বীকার করার উপায় নেই, প্রস্তুতিই একমাত্র রক্ষা কবচ।",
+      "screen_text": "ভৌগোলিক বাস্তবতাকে অস্বীকার করার উপায় নেই, প্রস্তুতিই",
+      "highlight": "",
+      "visual_query": "thick green forest canopy overhead"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
