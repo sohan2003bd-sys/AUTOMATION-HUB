@@ -1,0 +1,57 @@
+{
+  "title": "কম সময়ে বেশি পড়া মনে রাখার পোমোডোরো টেকনিক",
+  "description": "সারাদিন বই নিয়ে বসে থেকেও পড়া হয় না? জেনে নিন পোমোডোরো টেকনিকের সঠিক ব্যবহার, যা আপনার মনোযোগ বাড়াতে সাহায্য করবে।",
+  "tags": [
+    "পড়াশোনা",
+    "পোমোডোরো টেকনিক",
+    "Study Tips",
+    "Pomodoro Technique",
+    "Student",
+    "Education",
+    "ফোকাস",
+    "মনে রাখার উপায়",
+    "Chakri",
+    "Bangla"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "সারাদিন বই নিয়ে বসে থাকা মানেই বেশি পড়া নয়, আসল ব্যাপার হলো মনোযোগ।",
+      "screen_text": "সারাদিন বই নিয়ে বসে থাকা মানেই বেশি",
+      "highlight": "",
+      "visual_query": "closed thick book on wooden desk"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, পঁচিশ মিনিট টানা একটানা মন দিয়ে পড়ো, অন্য কোনো দিকে তাকাবে না।",
+      "screen_text": "এক, পঁচিশ মিনিট টানা একটানা মন দিয়ে",
+      "highlight": "",
+      "visual_query": "ticking analog clock close up"
+    },
+    {
+      "kind": "step",
+      "narration": "দুই, পড়া শেষে ঠিক পাঁচ মিনিটের একটা ছোট বিরতি নাও, ফোন ধরা নিষেধ।",
+      "screen_text": "দুই, পড়া শেষে ঠিক পাঁচ মিনিটের একটা",
+      "highlight": "",
+      "visual_query": "empty coffee cup on saucer"
+    },
+    {
+      "kind": "step",
+      "narration": "তিন, এভাবে চারবার করার পর একটা বড় পনেরো মিনিটের বিরতি নাও।",
+      "screen_text": "তিন, এভাবে চারবার করার পর একটা বড়",
+      "highlight": "",
+      "visual_query": "green potted plant near window"
+    },
+    {
+      "kind": "outro",
+      "narration": "সঠিক নিয়মে সময় ভাগ করে পড়লে ক্লান্তি কমে এবং পড়া মনে থাকে বেশি।",
+      "screen_text": "সঠিক নিয়মে সময় ভাগ করে পড়লে ক্লান্তি",
+      "highlight": "",
+      "visual_query": "open notebook with pen overhead"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
