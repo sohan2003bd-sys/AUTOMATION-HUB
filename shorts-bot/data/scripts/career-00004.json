@@ -1,0 +1,57 @@
+{
+  "title": "চাকরির ইন্টারভিউতে ক্যারিয়ার গ্যাপ ব্যাখ্যা করার সঠিক নিয়ম",
+  "description": "চাকরির ইন্টারভিউতে ক্যারিয়ার গ্যাপ বা বিরতি কীভাবে পেশাদারভাবে ব্যাখ্যা করবেন? জেনে নিন ইতিবাচক ভাষা ব্যবহারের কার্যকর কৌশল।",
+  "tags": [
+    "job interview tips",
+    "career gap",
+    "চাকরির ইন্টারভিউ",
+    "ক্যারিয়ার গ্যাপ",
+    "interview preparation",
+    "job search bd",
+    "পেশাদার দক্ষতা",
+    "চাকরি",
+    "career advice",
+    "interview skills"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "সিভিতে গ্যাপ থাকলে ইন্টারভিউ বোর্ডে বুক ধড়ফড় করে, কিন্তু আসল কথা হলো সঠিক ব্যাখ্যাই সব বদলে দিতে পারে।",
+      "screen_text": "সিভিতে গ্যাপ থাকলে ইন্টারভিউ বোর্ডে বুক ধড়ফড়",
+      "highlight": "",
+      "visual_query": "desk with a printed resume and pen"
+    },
+    {
+      "kind": "step",
+      "narration": "ক্যারিয়ার গ্যাপ লুকানোর চেষ্টা না করে, ওই সময়ে কী শিখেছেন তা বলাটাই পেশাদারিত্ব।",
+      "screen_text": "ক্যারিয়ার গ্যাপ লুকানোর চেষ্টা না করে, ওই",
+      "highlight": "",
+      "visual_query": "close up of a closed laptop on wooden table"
+    },
+    {
+      "kind": "step",
+      "narration": "বিরতির সময় কোনো নতুন কোর্স বা স্কিল শিখলে তা স্পষ্টভাবে তুলে ধরুন।",
+      "screen_text": "বিরতির সময় কোনো নতুন কোর্স বা স্কিল",
+      "highlight": "",
+      "visual_query": "notebook with handwritten notes and coffee cup"
+    },
+    {
+      "kind": "tip",
+      "narration": "ব্যক্তিগত কারণ থাকলে সংক্ষেপে বলুন, এবং ফোকাস রাখুন বর্তমান প্রস্তুতি ও কাজের স্পৃহায়।",
+      "screen_text": "ব্যক্তিগত কারণ থাকলে সংক্ষেপে বলুন, এবং ফোকাস",
+      "highlight": "",
+      "visual_query": "soft morning light through office window blinds"
+    },
+    {
+      "kind": "outro",
+      "narration": "অতীতের বিরতি নয়, আপনার বর্তমান প্রস্তুতিই ইন্টারভিউতে আসল ভূমিকা রাখে।",
+      "screen_text": "অতীতের বিরতি নয়, আপনার বর্তমান প্রস্তুতিই ইন্টারভিউতে",
+      "highlight": "",
+      "visual_query": "empty modern office corridor with warm lighting"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
