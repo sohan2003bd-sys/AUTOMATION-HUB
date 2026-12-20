@@ -1,0 +1,64 @@
+{
+  "title": "কাজের মাঝে মানসিক চাপ কমাতে বক্স ব্রিদিং",
+  "description": "কাজের ব্যস্ততায় মনের অজান্তে তৈরি হওয়া উদ্বেগ কমাতে জেনে নিন বক্স ব্রিদিং বা নিয়ন্ত্রিত শ্বাস-প্রশ্বাসের বৈজ্ঞানিক ও কার্যকরী নিয়ম। মাত্র কয়েক মিনিটে মন শান্ত করুন।",
+  "tags": [
+    "mental health",
+    "मानसिक চাপ",
+    "box breathing",
+    "উদ্বেগ কমানো",
+    "lifestyle",
+    "mindfulness",
+    "স্বাস্থ্য টিপস",
+    "stress relief",
+    "বাংলাদেশ",
+    "productivity"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "সব গভীর শ্বাস-প্রশ্বাসই মানসিক চাপ কমাতে সমানভাবে কাজ করে, ধারণাটি সম্পূর্ণ ভুল।",
+      "screen_text": "সব গভীর শ্বাস-প্রশ্বাসই মানসিক চাপ কমাতে সমানভাবে",
+      "highlight": "",
+      "visual_query": "close up abstract clock ticking"
+    },
+    {
+      "kind": "step",
+      "narration": "কাজের মাঝে হঠাৎ উদ্বেগ বাড়লে প্রয়োজন সঠিক নিয়মের বৈজ্ঞানিক চর্চা।",
+      "screen_text": "কাজের মাঝে হঠাৎ উদ্বেগ বাড়লে প্রয়োজন সঠিক",
+      "highlight": "",
+      "visual_query": "empty office desk with pen and paper"
+    },
+    {
+      "kind": "step",
+      "narration": "এর নাম বক্স ব্রিদিং, যা স্নায়ুতন্ত্রকে দ্রুত শান্ত করতে সাহায্য করে।",
+      "screen_text": "এর নাম বক্স ব্রিদিং, যা স্নায়ুতন্ত্রকে দ্রুত",
+      "highlight": "",
+      "visual_query": "green potted plant on wooden table"
+    },
+    {
+      "kind": "tip",
+      "narration": "চার সেকেন্ড শ্বাস নিন, চার সেকেন্ড আটকে রাখুন, চার সেকেন্ডে ছাড়ুন।",
+      "screen_text": "চার সেকেন্ড শ্বাস নিন, চার সেকেন্ড আটকে",
+      "highlight": "",
+      "visual_query": "slow pan over empty coffee mug"
+    },
+    {
+      "kind": "tip",
+      "narration": "আবার খালি ফুসফুসে চার সেকেন্ড অপেক্ষা করে চক্রটি চারবার পুনরাবৃত্তি করুন।",
+      "screen_text": "আবার খালি ফুসফুসে চার সেকেন্ড অপেক্ষা করে",
+      "highlight": "",
+      "visual_query": "sunlight falling through window blinds"
+    },
+    {
+      "kind": "outro",
+      "narration": "নিয়ন্ত্রित শ্বাস-প্রশ্বাস কেবল মনকে সতেজ রাখে না, কাজের মনোযোগও বহুগুণ বাড়িয়ে দেয়।",
+      "screen_text": "নিয়ন্ত্রित শ্বাস-প্রশ্বাস কেবল মনকে সতেজ রাখে না,",
+      "highlight": "",
+      "visual_query": "calm river water surface reflection"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
