@@ -1,0 +1,68 @@
+{
+  "title": "ভারতের কয়লা খনিতে বিস্ফোরণ, নিহত ৪২",
+  "description": "ভারতের একটি কয়লা খনিতে ভয়াবহ বিস্ফোরণে বিয়াল্লিশ জনের প্রাণহানির মর্মান্তিক ঘটনা। জীবিত উদ্ধারের আশা প্রায় ক্ষীণ। বিস্তারিত জানতে ভিডিওটি দেখুন।",
+  "tags": [
+    "কয়লা খনি",
+    "দুর্ঘটনা",
+    "ভারত",
+    "খবর",
+    "coal mine explosion",
+    "accident news",
+    "breaking news",
+    "current affairs",
+    "world news",
+    "daily news"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "ভারতের এক কয়লা খনিতে ভয়াবহ বিস্ফোরণে মারা গেছেন বিয়াল্লিশ জন!",
+      "screen_text": "ভারতের এক কয়লা খনিতে ভয়াবহ বিস্ফোরণে মারা",
+      "highlight": "",
+      "visual_query": "dark coal mine entrance"
+    },
+    {
+      "kind": "step",
+      "narration": "কী ঘটেছে খনিতে? উনিশে ডিসেম্বর দুই হাজার ছাব্বিশ সালের এই দুর্ঘটনায় নেমে এসেছে গভীর শোক।",
+      "screen_text": "কী ঘটেছে খনিতে? উনিশে ডিসেম্বর দুই হাজার",
+      "highlight": "",
+      "visual_query": "industrial machinery abandoned site"
+    },
+    {
+      "kind": "step",
+      "narration": "কেন খনি দুর্ঘটনা বারবার ঘটে? নিরাপত্তা ব্যবস্থার ঘাটতি আর ঝুঁকিপূর্ণ কাজের পরিবেশই এর মূল কারণ।",
+      "screen_text": "কেন খনি দুর্ঘটনা বারবার ঘটে? নিরাপত্তা ব্যবস্থার",
+      "highlight": "",
+      "visual_query": "heavy industrial gear rusty"
+    },
+    {
+      "kind": "step",
+      "narration": "এখন পরিস্থিতি কেমন? উদ্ধারকাজ চালালেও আটকে থাকা বাকিদের জীবিত পাওয়ার আশা অত্যন্ত ক্ষীণ।",
+      "screen_text": "এখন পরিস্থিতি কেমন? উদ্ধারকাজ চালালেও আটকে থাকা",
+      "highlight": "",
+      "visual_query": "empty dusty tunnelwide shot"
+    },
+    {
+      "kind": "tip",
+      "narration": "শিল্প কারখানায় এমন ঝুঁকি এড়াতে কঠোর নিরাপত্তা বিধিমালা এবং নিয়মিত তদারকি নিশ্চিত করা জরুরি।",
+      "screen_text": "শিল্প কারখানায় এমন ঝুঁকি এড়াতে কঠোর নিরাপত্তা",
+      "highlight": "",
+      "visual_query": "safety helmet on table"
+    },
+    {
+      "kind": "outro",
+      "narration": "খনি শ্রমিকের জীবনের নিরাপত্তা নিশ্চিত করাটাই সবচেয়ে বড় দায়িত্ব।",
+      "screen_text": "খনি শ্রমিকের জীবনের নিরাপত্তা নিশ্চিত করাটাই সবচেয়ে",
+      "highlight": "",
+      "visual_query": "dimly lit empty corridor"
+    }
+  ],
+  "sources": [
+    "The Daily Ittefaq"
+  ],
+  "facts": [
+    "ভারতের কয়লা খনি বিস্ফোরণে নিহত ৪২, জীবিত উদ্ধারের আশা ক্ষীণ (সূত্র: The Daily Ittefaq, Sat, 19 Dec 2026)"
+  ],
+  "fact_check": []
+}
