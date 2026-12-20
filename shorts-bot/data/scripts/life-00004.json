@@ -1,0 +1,64 @@
+{
+  "title": "বড়দের সাথে মতের অমিল? যেভাবে বোঝাবেন",
+  "description": "পরিবারে বড়দের সাথে মতের অমিল হওয়া স্বাভাবিক। তর্ক না করে কীভাবে ধৈর্য ধরে নিজের কথা বুঝিয়ে বলবেন এবং সম্পর্ক সুস্থ রাখবেন, তা জানুন এই ভিডিওতে।",
+  "tags": [
+    "পরিবার",
+    "সম্পর্ক",
+    "family relationship",
+    "communication",
+    "मानसिक स्वास्थ्य",
+    "mental health",
+    "জীবনযাপন",
+    "সচেতনতা",
+    "life tips",
+    "relationship advice"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "খাবার টেবিলে রোজই কি বয়োজ্যেষ্ঠদের সাথে কথার লড়াই হচ্ছে? কিন্তু আসল কথা হলো, তর্ক জিতলেই সম্পর্ক জেতা যায় না।",
+      "screen_text": "খাবার টেবিলে রোজই কি বয়োজ্যেষ্ঠদের সাথে কথার",
+      "highlight": "",
+      "visual_query": "wooden dining table warm lighting overhead shot"
+    },
+    {
+      "kind": "step",
+      "narration": "পার্থক্যটা খুব স্বাভাবিক। প্রজন্মের ব্যবধানে ভাবনায় অমিল থাকতেই পারে। একে ভুল না ভেবে ভিন্ন দৃষ্টিভঙ্গি হিসেবে দেখা দরকার।",
+      "screen_text": "পার্থক্যটা খুব স্বাভাবিক। প্রজন্মের ব্যবধানে ভাবনায় অমিল",
+      "highlight": "",
+      "visual_query": "empty vintage pocket watch on wooden desk"
+    },
+    {
+      "kind": "step",
+      "narration": "হটকারী প্রতিক্রিয়া জানালে দূরত্ব বাড়ে। এতে নিজের যুক্তিগুলোও চাপা পড়ে যায়, আর ভুল বোঝাবুঝি আরও গভীর হয়।",
+      "screen_text": "হটকারী প্রতিক্রিয়া জানালে দূরত্ব বাড়ে। এতে নিজের",
+      "highlight": "",
+      "visual_query": "closed old hardcover book on dark shelf"
+    },
+    {
+      "kind": "tip",
+      "narration": "কথা বলার সময় আগে তাদের পুরো বক্তব্য শুনুন। তিন থেকে পাঁচ সেকেন্ড বিরতি নিয়ে শান্ত গলায় নিজের পয়েন্ট উপস্থাপন করুন।",
+      "screen_text": "কথা বলার সময় আগে তাদের পুরো বক্তব্য",
+      "highlight": "",
+      "visual_query": "white ceramic teacup steaming on saucer"
+    },
+    {
+      "kind": "tip",
+      "narration": "তর্ক নয়, সমঝোতাই মূল চাবিকাঠি। প্রয়োজনে বিষটি সেদিনের মতো মূলতবি রাখুন এবং অন্য সময়ে ঠান্ডা মাথায় আলোচনা করুন।",
+      "screen_text": "তর্ক নয়, সমঝোতাই মূল চাবিকাঠি। প্রয়োজনে বিষটি",
+      "highlight": "",
+      "visual_query": "empty wooden corridor soft natural sunlight"
+    },
+    {
+      "kind": "outro",
+      "narration": "সম্পর্ক টিকিয়ে রাখতে জেতার চেয়ে বোঝাপড়া অনেক বেশি জরুরি।",
+      "screen_text": "সম্পর্ক টিকিয়ে রাখতে জেতার চেয়ে বোঝাপড়া অনেক",
+      "highlight": "",
+      "visual_query": "lonely green plant pot on minimalist windowsill"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
