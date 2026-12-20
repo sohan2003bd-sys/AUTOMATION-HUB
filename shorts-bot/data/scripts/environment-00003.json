@@ -1,0 +1,64 @@
+{
+  "title": "বৃষ্টির পানি সংরক্ষণ: খরচ কমানোর সহজ উপায়",
+  "description": "প্রতি ফোঁটা বৃষ্টির পানি জমিয়ে ঘরের কাজে ব্যবহার করলে পানির বিল ও ভূগর্ভস্থ পানির ওপর চাপ কমে। জেনে নিন সহজ পদ্ধতি ও সুফল।",
+  "tags": [
+    "বৃষ্টির পানি",
+    "পানি সংরক্ষণ",
+    "পরিবেশ",
+    "water conservation",
+    "rainwater harvesting",
+    "বাংলাদেশ",
+    "water saving tips",
+    "eco friendly",
+    "প্রকৃতি",
+    "জলবায়ু"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "পানির বিল প্রতি মাসে আপনার পকেট খালি করছে? বৃষ্টির পানি জমিয়ে কমিয়ে ফেলুন এই খরচ।",
+      "screen_text": "পানির বিল প্রতি মাসে আপনার পকেট খালি",
+      "highlight": "",
+      "visual_query": "heavy rain falling on rooftop"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, ছাদের পানি পাইপের মাধ্যমে ফিল্টারে নিন।",
+      "screen_text": "এক, ছাদের পানি পাইপের মাধ্যমে ফিল্টারে নিন।",
+      "highlight": "",
+      "visual_query": "metal rainwater pipe close up"
+    },
+    {
+      "kind": "step",
+      "narration": "দুই, পরিষ্কার রিজার্ভারে সেই পানি জমিয়ে রাখুন।",
+      "screen_text": "দুই, পরিষ্কার রিজার্ভারে সেই পানি জমিয়ে রাখুন।",
+      "highlight": "",
+      "visual_query": "large plastic water tank outdoor"
+    },
+    {
+      "kind": "step",
+      "narration": "তিন, এই পানি দিয়ে বাগান ও ঘরের নানা কাজ করুন।",
+      "screen_text": "তিন, এই পানি দিয়ে বাগান ও ঘরের",
+      "highlight": "",
+      "visual_query": "watering garden plants with hose"
+    },
+    {
+      "kind": "tip",
+      "narration": "এতে ভূগর্ভস্থ পানির ওপর চাপ কমে এবং খনিজসমৃদ্ধ পানি গাছের জন্য খুবই ভালো।",
+      "screen_text": "এতে ভূগর্ভস্থ পানির ওপর চাপ কমে এবং",
+      "highlight": "",
+      "visual_query": "green leaves with water drops"
+    },
+    {
+      "kind": "outro",
+      "narration": "প্রকৃতির এই দান সংরক্ষণ করলেই বাঁচবে পরিবেশ ও আপনার অর্থ।",
+      "screen_text": "প্রকৃতির এই দান সংরক্ষণ করলেই বাঁচবে পরিবেশ",
+      "highlight": "",
+      "visual_query": "calm blue sky after rain"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
