@@ -1,0 +1,79 @@
+{
+  "title": "শহরের গরমে ছাদ ও বারান্দায় গাছ লাগানোর কৌশল",
+  "description": "শহরের কংক্রিটের গরমে ছাদ ও বারান্দায় গাছ লাগিয়ে কীভাবে ঘরের তাপমাত্রা প্রাকৃতিকভাবে কমানো যায়, তা জেনে নিন এই ভিডিওতে।",
+  "tags": [
+    "পরিবেশ",
+    "জলবায়ু",
+    "গাছপালা",
+    "ছাদবাগান",
+    "বারান্দার_গাছ",
+    "শহরের_তাপমাত্রা",
+    "প্রাকৃতিক_উপায়",
+    "Environment",
+    "Roof Garden",
+    "Green Living"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "কংক্রিটের শহরে ঘরের ভেতরে কি গরমে টেকা দায় হয়ে উঠছে?",
+      "screen_text": "কংক্রিটের শহরে ঘরের ভেতরে কি গরমে টেকা",
+      "highlight": "",
+      "visual_query": "hot urban concrete buildings"
+    },
+    {
+      "kind": "step",
+      "narration": "রোদের তাপ সরাসরি ছাদ ও দেওয়ালে পড়ে ঘর গরম করে তোলে।",
+      "screen_text": "রোদের তাপ সরাসরি ছাদ ও দেওয়ালে পড়ে",
+      "highlight": "",
+      "visual_query": "harsh sunlight on rooftop"
+    },
+    {
+      "kind": "step",
+      "narration": "এতে ঘরের ভেতরের তাপমাত্রা বাইরের চেয়ে অনেক বেড়ে যায়।",
+      "screen_text": "এতে ঘরের ভেতরের তাপমাত্রা বাইরের চেয়ে অনেক",
+      "highlight": "",
+      "visual_query": "thermometer high temperature heat"
+    },
+    {
+      "kind": "tip",
+      "narration": "সমাধান হিসেবে ঘরের ছাদ বা বারান্দায় গাছ লাগাতে পারেন।",
+      "screen_text": "সমাধান হিসেবে ঘরের ছাদ বা বারান্দায় গাছ",
+      "highlight": "",
+      "visual_query": "green plants on balcony"
+    },
+    {
+      "kind": "tip",
+      "narration": "টবে বা মাচা তৈরি করে গাছ রাখলে রোদ সরাসরি ছাদ ছুঁতে পারে না।",
+      "screen_text": "টবে বা মাচা তৈরি করে গাছ রাখলে",
+      "highlight": "",
+      "visual_query": "rooftop garden pots green"
+    },
+    {
+      "kind": "tip",
+      "narration": "গাছপালা প্রাকৃতিকভাবে আশপাশের বাতাস ঠান্ডা ও স্নিগ্ধ রাখে।",
+      "screen_text": "গাছপালা প্রাকৃতিকভাবে আশপাশের বাতাস ঠান্ডা ও স্নিগ্ধ",
+      "highlight": "",
+      "visual_query": "fresh green leaves nature"
+    },
+    {
+      "kind": "outro",
+      "narration": "আজই ঘরের খালি জায়গায় গাছ বসিয়ে ঘর ঠান্ডা রাখুন।",
+      "screen_text": "আজই ঘরের খালি জায়গায় গাছ বসিয়ে ঘর",
+      "highlight": "",
+      "visual_query": "watering green potted plants"
+    }
+  ],
+  "sources": [
+    "Anandabazar Patrika",
+    "Jagonews24",
+    "কালের কণ্ঠ"
+  ],
+  "facts": [
+    "কলকাতার বুকেই এক টুকরো ‘চিন’! শীতের সকালে ছোটদের নিয়ে ঘুরে আসুন তাদের প্রিয় নুড্‌লের ‘দেশ’ থেকে (সূত্র: Anandabazar Patrika, Mon, 21 Dec 2026)",
+    "বাড়ছে শীত, ৫০ টাকা থেকে ১০ হাজারে মিলছে গরম পোশাক (সূত্র: Jagonews24, Sun, 20 Dec 2026)",
+    "৯৫৩টি জানালার অনন্য স্থাপত্য, ঘুরে আসতে পারেন জয়পুরের হাওয়া মহল (সূত্র: কালের কণ্ঠ, Sun, 20 Dec 2026)"
+  ],
+  "fact_check": []
+}
