@@ -1,0 +1,61 @@
+{
+  "title": "বিটকয়েনের দাম কি কমে যাচ্ছে?",
+  "description": "ডিসেম্বরে বিটকয়েনের দাম ২৩ দশমিক ৮ শতাংশ কমে যাওয়ার সাম্প্রতিক তথ্য ও এর প্রভাব নিয়ে সচেতনতামূলক আলোচনা। ক্রিপ্টো মার্কেটে বিনিয়োগের আগে জেনেশুনে সিদ্ধান্ত নিন।",
+  "tags": [
+    "বিটকয়েন",
+    "ক্রিপ্টোকারেন্সি",
+    "Bitcoin price",
+    "Crypto market",
+    "অর্থনীতি",
+    "টাকা পয়সা",
+    "বিনিয়োগ",
+    "সচেতনতা",
+    "Financial news",
+    "Bangladesh"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "ডিসেম্বরে বিটকয়েনের দাম হঠাৎ কমে গেছে তেইশ দশমিক আট শতাংশ।",
+      "screen_text": "ডিসেম্বরে বিটকয়েনের দাম হঠাৎ কমে গেছে তেইশ",
+      "highlight": "",
+      "visual_query": "digital crypto chart declining downward"
+    },
+    {
+      "kind": "step",
+      "narration": "ফলে গত দুই বছরের মধ্যে প্রথমবারের মতো বড় ধরনের পতনের ঝুঁকিতে পড়েছে এই ক্রিপ্টোকারেন্সি।",
+      "screen_text": "ফলে গত দুই বছরের মধ্যে প্রথমবারের মতো",
+      "highlight": "",
+      "visual_query": "computer screen showing stock red graph"
+    },
+    {
+      "kind": "step",
+      "narration": "ডিজিটাল মুদ্রার বাজারে এই বড় ওঠানামা বিনিয়োগকারীদের চিন্তায় ফেলে দিয়েছে।",
+      "screen_text": "ডিজিটাল মুদ্রার বাজারে এই বড় ওঠানামা বিনিয়োগকারীদের",
+      "highlight": "",
+      "visual_query": "dark room with glowing server lights"
+    },
+    {
+      "kind": "tip",
+      "narration": "ক্রিপ্টো বা যেকোনো ঝুঁকিপূর্ণ বাজারে টাকা খাটানোর আগে বিশ্ববাজারের খবর নিয়মিত রাখুন।",
+      "screen_text": "ক্রিপ্টো বা যেকোনো ঝুঁকিপূর্ণ বাজারে টাকা খাটানোর",
+      "highlight": "",
+      "visual_query": "old wooden desk with calculator and pen"
+    },
+    {
+      "kind": "outro",
+      "narration": "না বুঝে বিনিয়োগ না করে, জেনেশুনে আর্থিক সিদ্ধান্ত নিন।",
+      "screen_text": "না বুঝে বিনিয়োগ না করে, জেনেশুনে আর্থিক",
+      "highlight": "",
+      "visual_query": "closed metal safe in dark room"
+    }
+  ],
+  "sources": [
+    "Vietnam.vn"
+  ],
+  "facts": [
+    "ডিসেম্বরে বিটকয়েনের দাম ২৩.৮ শতাংশ কমেছে, ফলে এটি দুই বছরের মধ্যে প্রথমবারের মতো দাম কমার ঝুঁকিতে পড়েছে। (সূত্র: Vietnam.vn, Sat, 19 Dec 2026)"
+  ],
+  "fact_check": []
+}
