@@ -1,0 +1,68 @@
+{
+  "title": "আন্তর্জাতিক বাজারে স্বর্ণের দাম কমলো কেন?",
+  "description": "আন্তর্জাতিক বাজারে স্বর্ণের দরপতনের সাম্প্রতিক খবরটি জেনে নিন। কেন দাম কমলো এবং এর পেছনের বাস্তবতা কী, তা সহজ বাংলায় ব্যাখ্যা করা হয়েছে এই ভিডিওতে।",
+  "tags": [
+    "স্বর্ণের বাজার",
+    "গোল্ড প্রাইস",
+    "আন্তর্জাতিক বাজার",
+    "স্বর্ণের দাম",
+    "Gold Price",
+    "Market News",
+    "Daily Bonik Barta",
+    "অর্থনীতি",
+    "Business News",
+    "Bangladesh"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "স্বর্ণের দাম কি সবসময় বাড়তেই থাকে? ধারণাটা সবসময় ঠিক নয়।",
+      "screen_text": "স্বর্ণের দাম কি সবসময় বাড়তেই থাকে? ধারণাটা",
+      "highlight": "",
+      "visual_query": "gold bars in bank vault"
+    },
+    {
+      "kind": "step",
+      "narration": "সম্প্রতি আন্তর্জাতিক বাজারে ঘটেছে অন্য চিত্র।",
+      "screen_text": "সম্প্রতি আন্তর্জাতিক বাজারে ঘটেছে অন্য চিত্র।",
+      "highlight": "",
+      "visual_query": "global stock market trading screen"
+    },
+    {
+      "kind": "step",
+      "narration": "চলতি সপ্তাহের তথ্যে দেখা গেছে আন্তর্জাতিক বাজারে স্বর্ণের দরপতন হয়েছে।",
+      "screen_text": "চলতি সপ্তাহের তথ্যে দেখা গেছে আন্তর্জাতিক বাজারে",
+      "highlight": "",
+      "visual_query": "falling financial graph on monitor"
+    },
+    {
+      "kind": "step",
+      "narration": "বাজার বিশ্লেषकদের মতে, বৈশ্বিক অর্থনৈতিক নানা সূচকের পরিবর্তনের কারণে এই দরপতন দেখা গেছে।",
+      "screen_text": "বাজার বিশ্লেषकদের মতে, বৈশ্বিক অর্থনৈতিক নানা সূচকের",
+      "highlight": "",
+      "visual_query": "empty banking hall interior"
+    },
+    {
+      "kind": "tip",
+      "narration": "যেকোনো বড় আর্থিক সিদ্ধান্তের আগে বিশ্ববাজারের নির্ভরযোগ্য তথ্য নিয়মিত যাচাই করুন।",
+      "screen_text": "যেকোনো বড় আর্থিক সিদ্ধান্তের আগে বিশ্ববাজারের নির্ভরযোগ্য",
+      "highlight": "",
+      "visual_query": "financial newspaper on wooden desk"
+    },
+    {
+      "kind": "outro",
+      "narration": "বাজারের সঠিক খবর জানুন, সচেতন সিদ্ধান্ত নিন।",
+      "screen_text": "বাজারের সঠিক খবর জানুন, সচেতন সিদ্ধান্ত নিন।",
+      "highlight": "",
+      "visual_query": "modern office building exterior facade"
+    }
+  ],
+  "sources": [
+    "Daily Bonik Barta"
+  ],
+  "facts": [
+    "আন্তর্জাতিক বাজারে স্বর্ণের দরপতন (সূত্র: Daily Bonik Barta, Mon, 21 Dec 2026)"
+  ],
+  "fact_check": []
+}
