@@ -1,0 +1,64 @@
+{
+  "title": "মাটির হাঁড়িতে রান্নার বৈজ্ঞানিক রহস্য",
+  "description": "প্রাচীনকালে মাটির হাঁড়িতে রান্নার প্রক্রিয়া কীভাবে খাবারের অম্লতা ও ক্ষারত্বের ভারসাম্য বজায় রাখত, তা জানতে ভিডিওটি শেষ পর্যন্ত দেখুন।",
+  "tags": [
+    "মাটির হাঁড়ি",
+    "রান্না",
+    "ইতিহাস",
+    "খাবার",
+    "বিজ্ঞান",
+    "Bangla food history",
+    "Clay pot cooking",
+    "Traditional cooking",
+    "Food science",
+    "Bengali culture"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "মাটির হাঁড়িতে রান্না তো ঐতিহ্য, কিন্তু আসল কথা হলো, এর পেছনে লুকিয়ে আছে দারুণ এক বিজ্ঞান।",
+      "screen_text": "মাটির হাঁড়িতে রান্না তো ঐতিহ্য, কিন্তু আসল",
+      "highlight": "",
+      "visual_query": "traditional clay pot on stove"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, পোড়ামাটির ক্ষারীয় উপাদান খাবারের অম্লতার সাথে মিশে এসিডিটি কমায়।",
+      "screen_text": "এক, পোড়ামাটির ক্ষারীয় উপাদান খাবারের অম্লতার সাথে",
+      "highlight": "",
+      "visual_query": "raw clay pots arranged neatly"
+    },
+    {
+      "kind": "step",
+      "narration": "দুই, হাঁড়ির পোরার প্রক্রিয়ায় এর গাছে থাকা খনিজগুলো ধীরে ধীরে খাবারে মিশে যায়।",
+      "screen_text": "দুই, হাঁড়ির পোরার প্রক্রিয়ায় এর গাছে থাকা",
+      "highlight": "",
+      "visual_query": "textured surface of baked clay"
+    },
+    {
+      "kind": "step",
+      "narration": "তিন, এই প্রাকৃতিক ভারসাম্য শরীরের হজম প্রক্রিয়া স্বাভাবিক রাখতে সাহায্য করে।",
+      "screen_text": "তিন, এই প্রাকৃতিক ভারসাম্য শরীরের হজম প্রক্রিয়া",
+      "highlight": "",
+      "visual_query": "steam rising from cooked food"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই আধুনিক পাত্রের পাশাপাশি মাঝেমধ্যে মাটির পাত্রে রান্না করার অভ্যাস করতে পারেন।",
+      "screen_text": "তাই আধুনিক পাত্রের পাশাপাশি মাঝেমধ্যে মাটির পাত্রে",
+      "highlight": "",
+      "visual_query": "kitchen counter with clay utensils"
+    },
+    {
+      "kind": "outro",
+      "narration": "প্রকৃতির নিয়ম মেনে তৈরি প্রাচীন পাত্রগুলো আমাদের স্বাস্থ্যের সুরক্ষায় আজও অনন্য।",
+      "screen_text": "প্রকৃতির নিয়ম মেনে তৈরি প্রাচীন পাত্রগুলো আমাদের",
+      "highlight": "",
+      "visual_query": "sunlight falling on earthenware"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
