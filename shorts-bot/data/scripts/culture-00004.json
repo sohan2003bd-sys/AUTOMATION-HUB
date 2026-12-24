@@ -1,0 +1,65 @@
+{
+  "title": "ভ্রমণে অপরিচিত সংস্কৃতির মানুষের সাথে যোগাযোগের টিপস",
+  "description": "নতুন দেশে ভ্রমণের সময় স্থানীয় সংস্কৃতি ও বডি ল্যাঙ্গুয়েজ বোঝা খুবই জরুরি। আজ জেনে নিন অপরিচিত মানুষের সাথে যোগাযোগের কিছু দরকারি শিষ্টাচার।",
+  "tags": [
+    "ভ্রমণ টিপস",
+    "সাংস্কৃতিক সচেতনতা",
+    "ভ্রমণ গাইড",
+    "travel tips",
+    "cultural etiquette",
+    "body language",
+    "ঘুরতে যাওয়া",
+    "বাঙালি ভ্রমণকারী",
+    "travel hacks",
+    "bengali vlogger",
+    "ভ্রমণ সচেতনতা"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "বিশ্বের বিভিন্ন দেশে মাথা নাড়ানোর অর্থ 'হ্যাঁ' নয়, অনেক জায়গায় এটি 'না' বোঝাতে ব্যবহৃত হয়!",
+      "screen_text": "বিশ্বের বিভিন্ন দেশে মাথা নাড়ানোর অর্থ 'হ্যাঁ'",
+      "highlight": "",
+      "visual_query": "slow motion busy city street corner"
+    },
+    {
+      "kind": "step",
+      "narration": "ভ্রমণের সময় নতুন সংস্কৃতিতে বডি ল্যাঙ্গুয়েজ ভুল বুঝলে পরিস্থিতি尴尬 হতে পারে।",
+      "screen_text": "ভ্রমণের সময় নতুন সংস্কৃতিতে বডি ল্যাঙ্গুয়েজ ভুল",
+      "highlight": "",
+      "visual_query": "old map and compass on wooden table"
+    },
+    {
+      "kind": "step",
+      "narration": "তাই স্থানীয় মানুষের সাথে কথা বলার সময় চোখের দিকে খুব বেশিক্ষণ তাকিয়ে থাকা এড়িয়ে চলুন। অনেক সংস্কৃতিতে এটি চ্যালেঞ্জ হিসেবে ধরা হয়।",
+      "screen_text": "তাই স্থানীয় মানুষের সাথে কথা বলার সময়",
+      "highlight": "",
+      "visual_query": "minimalist architectural archway in daylight"
+    },
+    {
+      "kind": "tip",
+      "narration": "সবসময় হাসিমুখে কথা বলুন। আপনার নম্রতা ও ধৈর্য যেকোনো ভাষাগত দূরত্ব কমিয়ে দেয়।",
+      "screen_text": "সবসময় হাসিমুখে কথা বলুন। আপনার নম্রতা ও",
+      "highlight": "",
+      "visual_query": "traditional local street food market stall"
+    },
+    {
+      "kind": "tip",
+      "narration": "কোনো কিছু দেওয়ার বা নেওয়ার সময় সবসময় ডান হাত ব্যবহার করুন। এটি বেশিরভাগ সংস্কৃতিতে সম্মানের প্রতীক।",
+      "screen_text": "কোনো কিছু দেওয়ার বা নেওয়ার সময় সবসময়",
+      "highlight": "",
+      "visual_query": "close up of hands exchanging small object"
+    },
+    {
+      "kind": "outro",
+      "narration": "ভ্রমণের আগে সেই দেশের সাধারণ শিষ্টাচার সম্পর্কে অন্তত পাঁচটি তথ্য জেনে নেওয়া ভালো।",
+      "screen_text": "ভ্রমণের আগে সেই দেশের সাধারণ শিষ্টাচার সম্পর্কে",
+      "highlight": "",
+      "visual_query": "open travel guide book on stone surface"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
