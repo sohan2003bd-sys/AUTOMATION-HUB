@@ -1,0 +1,64 @@
+{
+  "title": "মাটির নিচে লুকিয়ে থাকা হাজার বছরের সোমপুর মহাবিহার",
+  "description": "উপমহাদেশের প্রাচীনতম বিশ্ববিদ্যালয় সোমপুর মহাবিহার কীভাবে মাটির নিচে সংরক্ষিত ছিল এবং এর অনন্য স্থাপত্যশৈলী সম্পর্কে জানুন। ইতিহাস ও প্রত্নতত্ত্বের এক অজানা অধ্যায়।",
+  "tags": [
+    "সোমপুর মহাবিহার",
+    "Sompur Mahavihara",
+    "ইতিহাস",
+    "ancient history",
+    "বাংলাদেশ",
+    "Paharpur",
+    "পাহাড়পুর",
+    "architecture",
+    "Bangla history",
+    "প্রত্নতত্ত্ব"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "মাটির নিচে হাজার বছর ধরে কীভাবে লুকিয়ে ছিল উপমহাদেশের অন্যতম প্রাচীন এক বিশ্ববিদ্যালয়?",
+      "screen_text": "মাটির নিচে হাজার বছর ধরে কীভাবে লুকিয়ে",
+      "highlight": "",
+      "visual_query": "ancient ruins covered in grass aerial view"
+    },
+    {
+      "kind": "step",
+      "narration": "নওগাঁর পাহাড়পুরে অবস্থিত সোমপুর মহাবিহার একসময় বৌদ্ধ শিক্ষার বড় কেন্দ্র ছিল।",
+      "screen_text": "নওগাঁর পাহাড়পুরে অবস্থিত সোমপুর মহাবিহার একসময় বৌদ্ধ",
+      "highlight": "",
+      "visual_query": "ancient brick architecture wide shot sunlight"
+    },
+    {
+      "kind": "step",
+      "narration": "কালের বিবর্তনে পলিমাটির স্তр পড়ে এটি মাটির নিচে চলে যায়, যা একে রক্ষা করেছিল।",
+      "screen_text": "কালের বিবর্তনে পলিমাটির স্তр পড়ে এটি মাটির",
+      "highlight": "",
+      "visual_query": "layer of soil and old red bricks closeup"
+    },
+    {
+      "kind": "step",
+      "narration": "এর ক্রুশাকৃতির কেন্দ্রীয় মন্দির ও ইটের গাঁথুনি তৎকালীন দক্ষিণ এশীয় প্রকৌশলবিদ্যার উৎকর্ষ দেখায়।",
+      "screen_text": "এর ক্রুশাকৃতির কেন্দ্রীয় মন্দির ও ইটের গাঁথুনি",
+      "highlight": "",
+      "visual_query": "symmetrical ancient brick structure slow pan"
+    },
+    {
+      "kind": "tip",
+      "narration": "আমাদের প্রাচীন ঐতিহ্য ও স্থপত্য সম্পর্কে জানতে স্থানীয় প্রত্নতাত্ত্বিক স্থানগুলো ঘুরে দেখতে পারেন।",
+      "screen_text": "আমাদের প্রাচীন ঐতিহ্য ও স্থপত্য সম্পর্কে জানতে",
+      "highlight": "",
+      "visual_query": "old terracotta plaque on wall detail"
+    },
+    {
+      "kind": "outro",
+      "narration": "মাটির নিচের এই স্থাপত্য আমাদের প্রাচীন প্রকৌশল দক্ষতার এক অমর নিদর্শন।",
+      "screen_text": "মাটির নিচের এই স্থাপত্য আমাদের প্রাচীন প্রকৌশল",
+      "highlight": "",
+      "visual_query": "vast ancient archaeological site wide landscape"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
