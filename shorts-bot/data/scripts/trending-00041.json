@@ -1,0 +1,61 @@
+{
+  "title": "সাইবার হামলায় ব্যাংকের টাকা হারানোর নতুন নিয়ম",
+  "description": "অনলাইন বা সাইবার হামলায় গ্রাহকের অ্যাকাউন্ট থেকে টাকা চুরি গেলে তা ফেরতের বিষয়ে বাংলাদেশ ব্যাংকের নতুন সিদ্ধান্ত জেনে নিন। এখন থেকে ব্যাংকের দায় কতটুকু, তা জেনে রাখুন।",
+  "tags": [
+    "Bangladesh Bank",
+    "Cyber Attack",
+    "Bank Fraud",
+    "Online Banking",
+    "Cyber Security",
+    "বাংলাদেশ ব্যাংক",
+    "সাইবার হামলা",
+    "ব্যাংক অ্যাকাউন্ট",
+    "অনলাইন নিরাপত্তা",
+    "টাকা সুরক্ষা"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "অনলাইন ব্যাংকিংয়ে টাকা উধাও হলে সব দায় কি শুধু আপনার? ধারণাটা ভুল।",
+      "screen_text": "অনলাইন ব্যাংকিংয়ে টাকা উধাও হলে সব দায়",
+      "highlight": "",
+      "visual_query": "dark server room glowing lights"
+    },
+    {
+      "kind": "step",
+      "narration": "আগে গ্রাহক নিজেই সাইবার হামলার শিকার হতেন এবং পুরো ক্ষতি তাকেই পোহাতে হতো।",
+      "screen_text": "আগে গ্রাহক নিজেই সাইবার হামলার শিকার হতেন",
+      "highlight": "",
+      "visual_query": "old desktop computer on wooden desk"
+    },
+    {
+      "kind": "step",
+      "narration": "এখন বাংলাদেশ ব্যাংক জানিয়েছে, সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে সেই দায় ব্যাংককেই নিতে হবে।",
+      "screen_text": "এখন বাংলাদেশ ব্যাংক জানিয়েছে, সাইবার হামলায় গ্রাহকের",
+      "highlight": "",
+      "visual_query": "modern bank building facade exterior"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই যেকোনো অননুমোদিত লেনদেন দেখলে সাথে সাথে ব্যাংককে জানান এবং অফিসিয়াল নিয়মগুলো জেনে রাখুন।",
+      "screen_text": "তাই যেকোনো অননুমোদিত লেনদেন দেখলে সাথে সাথে",
+      "highlight": "",
+      "visual_query": "smartphone screen showing security lock"
+    },
+    {
+      "kind": "outro",
+      "narration": "গ্রাহকের সুরক্ষায় ব্যাংকের জবাবদিহি নিশ্চিত করাই এখন বড় পরিবর্তন।",
+      "screen_text": "গ্রাহকের সুরক্ষায় ব্যাংকের জবাবদিহি নিশ্চিত করাই এখন",
+      "highlight": "",
+      "visual_query": "metal vault door heavy lock"
+    }
+  ],
+  "sources": [
+    "Banglanews24"
+  ],
+  "facts": [
+    "সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে ব্যাংক দেবে: বাংলাদেশ ব্যাংক (সূত্র: Banglanews24, Wed, 23 Dec 2026)"
+  ],
+  "fact_check": []
+}
