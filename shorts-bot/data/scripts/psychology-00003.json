@@ -1,0 +1,63 @@
+{
+  "title": "সহজে নতুন অভ্যাস গড়ার জাদুকরী নিয়ম",
+  "description": "নতুন কোনো অভ্যাস শুরু করতে গিয়ে বারবার হেরে যাচ্ছেন? জেনে নিন জেমস ক্লিয়ারের 'হ্যাবিট স্ট্যাকিং' বা অভ্যাসের সিঁড়ি পদ্ধতি, যার সাহায্যে খুব সহজেই পুরোনো অভ্যাসের সাথে নতুন কাজ যুক্ত করা যায়।",
+  "tags": [
+    "habit stacking",
+    "অভ্যাস",
+    "मनস্তত্ত্ব",
+    "productivity",
+    "life hacks",
+    "mental health",
+    "personal growth",
+    "স্বভাব",
+    "productivity tips bangla"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "নতুন কোনো ভালো অভ্যাস রোজ শুরু করেও কেন টিকিয়ে রাখতে পারেন না?",
+      "screen_text": "নতুন কোনো ভালো অভ্যাস রোজ শুরু করেও",
+      "highlight": "",
+      "visual_query": "close up open planner desk"
+    },
+    {
+      "kind": "step",
+      "narration": "কারণ আমরা একদম শূন্য থেকে নতুন রুটিন বানাতে যাই, যা মস্তিষ্কের জন্য কঠিন।",
+      "screen_text": "কারণ আমরা একদম শূন্য থেকে নতুন রুটিন",
+      "highlight": "",
+      "visual_query": "overhead view blank notebook pen"
+    },
+    {
+      "kind": "step",
+      "narration": "সমাধান হলো হ্যাবিট স্ট্যাকিং বা অভ্যাসের সিঁড়ি পদ্ধতি।",
+      "screen_text": "সমাধান হলো হ্যাবিট স্ট্যাকিং বা অভ্যাসের সিঁড়ি",
+      "highlight": "",
+      "visual_query": "wooden staircase upward angle"
+    },
+    {
+      "kind": "tip",
+      "narration": "আপনার প্রতিদিনের পুরোনো কোনো কাজের সাথে নতুন কাজটি জুড়ে দিন।",
+      "screen_text": "আপনার প্রতিদিনের পুরোনো কোনো কাজের সাথে নতুন",
+      "highlight": "",
+      "visual_query": "pouring morning hot coffee cup"
+    },
+    {
+      "kind": "tip",
+      "narration": "যেমন, সকালে চা খাওয়ার পর নিয়ম করে অন্তত পাঁচ মিনিট বই পড়বেন।",
+      "screen_text": "যেমন, সকালে চা খাওয়ার পর নিয়ম করে",
+      "highlight": "",
+      "visual_query": "closed book wooden table"
+    },
+    {
+      "kind": "outro",
+      "narration": "পুরোনো অভ্যাসের হাত ধরেই নতুন অভ্যাস সহজে গড়ে ওঠে।",
+      "screen_text": "পুরোনো অভ্যাসের হাত ধরেই নতুন অভ্যাস সহজে",
+      "highlight": "",
+      "visual_query": "sunlight through window blinds"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
