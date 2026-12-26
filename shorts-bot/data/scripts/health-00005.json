@@ -1,0 +1,65 @@
+{
+  "title": "হাড়ের শক্তি বাড়াতে প্রতিদিন কী খাবেন?",
+  "description": "শরীরের হাড়ের গঠন ও শক্তি অটুট রাখতে প্রতিদিনের খাদ্যতালিকায় ক্যালসিয়াম ও ভিটামিন ডি-সমৃদ্ধ খাবার রাখার সুফলগুলো জেনে নিন। সুস্থ থাকুন, সচেতন থাকুন।",
+  "tags": [
+    "স্বাস্থ্যেরকথা",
+    "হাড়েরস্বাস্থ্য",
+    "ক্যালসিয়াম",
+    "ভিটামিনডি",
+    "স্বাস্থ্যটিপস",
+    "health tips bangla",
+    "strong bones",
+    "calcium foods",
+    "vitamin d sources",
+    "healthy lifestyle"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "বয়স বাড়ার সাথে সাথে শরীরের হাড় কি ভেতরে ভেতরে দুর্বল হয়ে পড়ছে?",
+      "screen_text": "বয়স বাড়ার সাথে সাথে শরীরের হাড় কি",
+      "highlight": "",
+      "visual_query": "macro shot of calcium supplement pills on wooden table"
+    },
+    {
+      "kind": "step",
+      "narration": "এক, হাড়ের গঠন ও শক্তি অটুট রাখতে প্রতিদিনের খাদ্যতালিকায় পর্যাপ্ত ক্যালসিয়াম রাখা জরুরি।",
+      "screen_text": "এক, হাড়ের গঠন ও শক্তি অটুট রাখতে",
+      "highlight": "",
+      "visual_query": "glass of fresh milk on rustic kitchen counter"
+    },
+    {
+      "kind": "step",
+      "narration": "দুই, ক্যালসিয়ামের পাশাপাশি ভিটামিন ডি-যুক্ত খাবার খাওয়া দরকার, যা পুষ্টি উপাদান শোষণে সাহায্য করে।",
+      "screen_text": "দুই, ক্যালসিয়ামের পাশাপাশি ভিটামিন ডি-যুক্ত খাবার খাওয়া",
+      "highlight": "",
+      "visual_query": "sunlight streaming through window on wooden floor"
+    },
+    {
+      "kind": "tip",
+      "narration": "তিন, নিয়ম করে দুধ, ছোট মাছ বা শাকসবজি খাওয়ার অভ্যাস গড়ে তুলুন।",
+      "screen_text": "তিন, নিয়ম করে দুধ, ছোট মাছ বা",
+      "highlight": "",
+      "visual_query": "fresh green leafy vegetables on wooden cutting board"
+    },
+    {
+      "kind": "outro",
+      "narration": "সঠিক খাবার ও সচেতনতাই পারে আপনার হাড়ের দীর্ঘস্থায়ী সুরক্ষা নিশ্চিত করতে।",
+      "screen_text": "সঠিক খাবার ও সচেতনতাই পারে আপনার হাড়ের",
+      "highlight": "",
+      "visual_query": "calm morning natural light on empty room interior"
+    }
+  ],
+  "sources": [
+    "বাংলার আলো নিউজ",
+    "Bdtoday"
+  ],
+  "facts": [
+    "রাত ৩টায় হরিপুর কাউন্টারে পু'ড়'ল বিআরটিসি বাস (সূত্র: বাংলার আলো নিউজ, Fri, 25 Dec 2026)",
+    "বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড (সূত্র: Bdtoday, Fri, 25 Dec 2026)",
+    "ভারতীয় উচ্চপদস্থ ৭ কর্মকর্তার সঙ্গে জয়-কাদেরের বৈঠক (সূত্র: বাংলার আলো নিউজ, Fri, 25 Dec 2026)",
+    "স্থানীয় বিনিয়োগ বাড়াতে এবং গ্রাহককেন্দ্রিক ব্যবসা গড়ে তোলার তাগিদ (সূত্র: বাংলার আলো নিউজ, Fri, 25 Dec 2026)"
+  ],
+  "fact_check": []
+}
