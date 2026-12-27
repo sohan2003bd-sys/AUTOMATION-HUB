@@ -1,0 +1,64 @@
+{
+  "title": "রাতে স্ক্রিন কমিয়ে চোখের যত্ন নিন",
+  "description": "ঘুমানোর আগে ফোনের নীল আলো চোখের মারাত্মক ক্ষতি করতে পারে। এই অভ্যাস বদল করে সুস্থ থাকার সহজ উপায় জানুন আজকের ভিডিওতে।",
+  "tags": [
+    "Health Tips",
+    "Eye Care",
+    "Screen Time",
+    "Sleep Health",
+    "স্বাস্থ্য টিপস",
+    "চোখের যত্ন",
+    "ঘুম",
+    "মোবাইল আসক্তি",
+    "awareness",
+    "bangla shorts"
+  ],
+  "tone": "warm",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "ঘুমানোর আগে ফোন স্ক্রিনের নীল আলো চোখের মারাত্মক ক্ষতি করছে, যা অনেকেই জানি না।",
+      "screen_text": "ঘুমানোর আগে ফোন স্ক্রিনের নীল আলো চোখের",
+      "highlight": "",
+      "visual_query": "smartphone glowing in dark room"
+    },
+    {
+      "kind": "step",
+      "narration": "সারাদিন ল্যাপটপ আর ফোনের পর রাতেও স্ক্রিনের সামনে কাটানো মানে চোখের ওপর অতিরিক্ত চাপ তৈরি করা।",
+      "screen_text": "সারাদিন ল্যাপটপ আর ফোনের পর রাতেও স্ক্রিনের",
+      "highlight": "",
+      "visual_query": "laptop screen glowing in dark"
+    },
+    {
+      "kind": "step",
+      "narration": "এই নীল আলো আমাদের মস্তিষ্কে ঘুমের হরমোন তৈরি হতে বাধা দেয়, ফলে ঘুম আসে দেরিতে।",
+      "screen_text": "এই নীল আলো আমাদের মস্তিষ্কে ঘুমের হরমোন",
+      "highlight": "",
+      "visual_query": "digital clock showing late night"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই নিয়ম করে ঘুমানোর অন্তত এক ঘণ্টা আগে সব ধরনের স্ক্রিন থেকে দূরে থাকুন।",
+      "screen_text": "তাই নিয়ম করে ঘুমানোর অন্তত এক ঘণ্টা",
+      "highlight": "",
+      "visual_query": "wooden bedside table with lamp"
+    },
+    {
+      "kind": "tip",
+      "narration": "বই পড়া বা হালকা আলো জ্বেলে বসার অভ্যাস করলে চোখ ও মন দুটোই শান্ত থাকে।",
+      "screen_text": "বই পড়া বা হালকা আলো জ্বেলে বসার",
+      "highlight": "",
+      "visual_query": "closed book on wooden desk"
+    },
+    {
+      "kind": "outro",
+      "narration": "আজ থেকেই রাতের রুটিনে এই ছোট পরিবর্তন এনে চোখকে সুরক্ষিত রাখুন।",
+      "screen_text": "আজ থেকেই রাতের রুটিনে এই ছোট পরিবর্তন",
+      "highlight": "",
+      "visual_query": "calm dark room with soft light"
+    }
+  ],
+  "sources": [],
+  "facts": [],
+  "fact_check": []
+}
