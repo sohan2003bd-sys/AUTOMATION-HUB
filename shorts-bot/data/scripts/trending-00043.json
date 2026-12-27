@@ -1,0 +1,67 @@
+{
+  "title": "মোরশেদুল ইসলাম গ্রেপ্তার: বর্তমান পরিস্থিতি",
+  "description": "সময় টিভির সাবেক চেয়ারম্যান ও চলচ্চিত্র নির্মাতা মোরশেদুল ইসলাম গ্রেপ্তারের সাম্প্রতিক খবরটি জেনে নিন। দেশের গণমাধ্যম ও সংস্কৃতি অঙ্গনে এটি একটি আলোচিত ঘটনা।",
+  "tags": [
+    "মোরশেদুল ইসলাম",
+    "সময় টিভি",
+    "বাংলাদেশ সংবাদ",
+    "চলচ্চিত্র নির্মাতা",
+    "breaking news bangladesh",
+    "somoy tv",
+    "morshedul islam",
+    "latest news bangla",
+    "bangladesh media"
+  ],
+  "tone": "serious",
+  "scenes": [
+    {
+      "kind": "hook",
+      "narration": "সব খবরই একরকম মনে হয়? কিন্তু কিছু খবর আমূল বদলে দেয় হিসাব।",
+      "screen_text": "সব খবরই একরকম মনে হয়? কিন্তু কিছু",
+      "highlight": "",
+      "visual_query": "empty newsroom desk with monitors"
+    },
+    {
+      "kind": "step",
+      "narration": "চলতি ছাব্বিশ সালের ছাব্বিশে ডিসেম্বর, গণমাধ্যম অঙ্গনে এল একটি বড় খবর।",
+      "screen_text": "চলতি ছাব্বিশ সালের ছাব্বিশে ডিসেম্বর, গণমাধ্যম অঙ্গনে",
+      "highlight": "",
+      "visual_query": "vintage desk calendar showing date"
+    },
+    {
+      "kind": "step",
+      "narration": "সময় টিভির সাবেক চেয়ারম্যান ও বিশিষ্ট চলচ্চিত্র নির্মাতা মোরশেদুল ইসলাম গ্রেপ্তার হয়েছেন।",
+      "screen_text": "সময় টিভির সাবেক চেয়ারম্যান ও বিশিষ্ট চলচ্চিত্র",
+      "highlight": "",
+      "visual_query": "microphone on wooden podium"
+    },
+    {
+      "kind": "tip",
+      "narration": "গণমাধ্যম জগতের এই পরিবর্তনগুলো দেশের সাংস্কৃতিক ও সামাজিক পরিমণ্ডলে গভীর প্রভাব ফেলে।",
+      "screen_text": "গণমাধ্যম জগতের এই পরিবর্তনগুলো দেশের সাংস্কৃতিক ও",
+      "highlight": "",
+      "visual_query": "old cinema film reels on table"
+    },
+    {
+      "kind": "tip",
+      "narration": "তাই যেকোনো তথ্যের সত্যতা যাচাই করতে কেবল নির্ভরযোগ্য ও অফিসিয়াল সূত্রের ওপর ভরসা রাখুন।",
+      "screen_text": "তাই যেকোনো তথ্যের সত্যতা যাচাই করতে কেবল",
+      "highlight": "",
+      "visual_query": "open newspaper under desk lamp"
+    },
+    {
+      "kind": "outro",
+      "narration": "যাচাই করা তথ্য জানুন, গুজবে কান দেবেন না।",
+      "screen_text": "যাচাই করা তথ্য জানুন, গুজবে কান দেবেন",
+      "highlight": "",
+      "visual_query": "lock on wooden door close up"
+    }
+  ],
+  "sources": [
+    "Dhakatimes24"
+  ],
+  "facts": [
+    "সময় টিভির সাবেক চেয়ারম্যান ও চলচ্চিত্র নির্মাতা মোরশেদুল ইসলাম গ্রেপ্তার (সূত্র: Dhakatimes24, Sat, 26 Dec 2026)"
+  ],
+  "fact_check": []
+}
